@@ -4,21 +4,23 @@
 
 Früher Entwurf, Februar 2026 / Early draft, February 2026: architecture sketch only, no implementation. Kept as the starting point of a series of iterations.
 
-FORGE is a multi-agent AI game development studio, forked from Hive. While Hive builds web applications with 17 AI agents, FORGE adapts the same proven orchestration framework for game development with 20 specialized agents. Public clean-room: [hive-showcase-public](https://github.com/EtroxTaran/hive-showcase-public).
+FORGE is an architecture sketch of a multi-agent game-development studio, related to Hive. Orchestration, agents, and shared infrastructure sit outside this repository. Public clean-room: [hive-showcase-public](https://github.com/EtroxTaran/hive-showcase-public).
 
 ## What is FORGE?
 
-FORGE is **not** a game engine. It's a **team of AI agents** that collaborates to build games — just like a real game studio, but powered by LLMs.
+The sketch describes roles that would collaborate on games.
 
-- 🎮 **20 AI Agents** covering every game development role
-- 🏗️ **Unreal Engine 5.5+** as primary engine (Godot as alternative)
-- 🧠 **Shared infrastructure** with Hive (monitoring, knowledge base, consensus engine)
-- 🔄 **Full SDLC** from concept to live service
+- 🎮 Planned roles for game-development disciplines
+- 🏗️ Unreal Engine 5.5+ is the intended primary engine in the sketch (Godot as an alternative)
+- 🧠 Monitoring, a knowledge base, and a consensus engine are ideas noted next to Hive, not components in this repo
+- 🔄 The sketch notes a path from concept toward live service, with no implementation
 
-## Agent Roster
+## Planned roles
 
-| Agent | Role | Focus |
-|-------|------|-------|
+Planned roles in the February 2026 sketch. The rows below are the design, not a running roster.
+
+| Label | Planned role | Focus |
+|-------|--------------|-------|
 | F1-COMMAND | Producer | Project management, coordination |
 | F2-PRODUCT | Game Designer | Game concept, mechanics, GDD |
 | F3-ARCHITECT | Technical Architect | Engine architecture, ECS, networking |
@@ -42,17 +44,17 @@ FORGE is **not** a game engine. It's a **team of AI agents** that collaborates t
 
 ## Relationship to Hive
 
-```
-Shared Foundation (Orchestration, MCP, Dashboard, Knowledge Base, Consensus)
-├── HIVE — Web/Fullstack (17 agents, React/Hono)
-└── FORGE — Game Dev (20 agents, Unreal/C++)
-```
+A relationship diagram from the sketch. It records an intended relationship only.
 
-~60% shared infrastructure. Different agent loadouts for different domains.
+```
+Sketch only
+├── HIVE — web/fullstack idea
+└── FORGE — game-dev role sketch (Unreal/C++ noted as the intended stack)
+```
 
 ## Current Status
 
-🚧 **Draft** — Architecture defined, implementation pending.
+🚧 **Draft** — February 2026 architecture sketch. No implementation.
 
 ## License
 
