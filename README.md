@@ -2,55 +2,59 @@
 
 > Where AI agents hammer out games.
 
-FORGE is a multi-agent AI game development studio, forked from [Hive](https://github.com/EtroxTaran/hive). While Hive builds web applications with 17 AI agents, FORGE adapts the same proven orchestration framework for game development with 20 specialized agents.
+Früher Entwurf, Februar 2026 / Early draft, February 2026: architecture sketch only, no implementation. Kept as the starting point of a series of iterations.
+
+FORGE is an architecture sketch of a multi-agent game-development studio, related to Hive. Orchestration, agents, and shared infrastructure are planned and not implemented anywhere. Public clean-room: [hive-showcase-public](https://github.com/EtroxTaran/hive-showcase-public).
 
 ## What is FORGE?
 
-FORGE is **not** a game engine. It's a **team of AI agents** that collaborates to build games — just like a real game studio, but powered by LLMs.
+The sketch describes roles that would collaborate on games.
 
-- 🎮 **20 AI Agents** covering every game development role
-- 🏗️ **Unreal Engine 5.5+** as primary engine (Godot as alternative)
-- 🧠 **Shared infrastructure** with Hive (monitoring, knowledge base, consensus engine)
-- 🔄 **Full SDLC** from concept to live service
+- 🎮 Planned roles for game-development disciplines
+- 🏗️ Unreal Engine 5.5+ is the intended primary engine in the sketch (Godot as an alternative)
+- 🧠 Monitoring, a knowledge base, and a consensus engine are ideas noted next to Hive, not components in this repo
+- 🔄 The sketch notes a path from concept toward live service, with no implementation
 
-## Agent Roster
+## Planned roles
 
-| Agent | Role | Focus |
-|-------|------|-------|
-| F1-COMMAND | Producer | Project management, coordination |
+Planned roles in the February 2026 sketch. The rows below are the design, not a running roster.
+
+| Label | Planned role | Focus |
+|-------|--------------|-------|
+| F1-COMMAND | Producer / Project Director | Project management, coordination |
 | F2-PRODUCT | Game Designer | Game concept, mechanics, GDD |
-| F3-ARCHITECT | Technical Architect | Engine architecture, ECS, networking |
+| F3-ARCHITECT | Technical Director | Engine architecture, ECS, networking |
 | F4-GAMEPLAY | Gameplay Programmer | Player mechanics, AI, UI |
-| F5-ENGINE | Engine Programmer | C++ core, rendering, physics |
-| F6-PIPELINE | Build Engineer | Asset pipeline, CI/CD, packaging |
-| F7-QA | Quality Assurance | Testing, playtesting, profiling |
-| F8-SECURITY | Security + Anti-Cheat | Server authority, anti-cheat |
-| F9-LIVEOPS | LiveOps Engineer | Game servers, matchmaking, updates |
-| F10-DOCS | Documentation | GDD, technical docs, postmortems |
-| F11-REVIEW | Code Review | Quality gates, review court |
-| F12-OBSERVER | Team Coach | Performance monitoring, coaching |
-| F13-AUTOMATION | Workflow Automation | Build automation, testing pipelines |
-| F14-CHAOS | Chaos Engineering | Stress testing, failure injection |
-| F15-ADVOCATE | Devil's Advocate | Challenge decisions constructively |
-| F16-PORTING | Platform Engineer | Cross-platform, console cert |
-| F17-LEVELDESIGN | Level Designer | Worlds, scripting, lighting |
+| F5-ENGINE | Engine Programmer | C++ core, rendering, physics, audio integration |
+| F6-PIPELINE | Tools & Pipeline Engineer | Asset pipeline, CI/CD, packaging |
+| F7-QA | QA Lead / Playtesting | Testing, playtesting, profiling |
+| F8-SECURITY | Security / Anti-Cheat Engineer | Server authority, anti-cheat |
+| F9-LIVEOPS | Live Operations Engineer | Game servers, matchmaking, updates |
+| F10-DOCS | Technical Writer / Documentation | GDD, technical docs, postmortems |
+| F11-REVIEW | Code Review Lead | Quality gates, review court |
+| F12-OBSERVER | Team Performance Coach | Performance monitoring, coaching |
+| F13-AUTOMATION | Build & Automation Engineer | Build automation, testing pipelines |
+| F14-CHAOS | Chaos Engineering (Game Servers) | Stress testing, failure injection |
+| F15-ADVOCATE | Devil's Advocate (Design Decisions) | Challenge decisions constructively |
+| F16-PORTING | Platform & Porting Specialist | Cross-platform, console certification |
+| F17-TRANSPARENCY | Process Monitoring & Audit | Decision logging, audit trail |
 | F18-NARRATIVE | Narrative Designer | Story, dialogue, quests |
-| F19-BALANCE | Balance Designer | Economy, progression, tuning |
-| F20-AUDIO | Audio Engineer | Sound, music, spatial audio |
+| F19-BALANCE | Game Balance Designer | Economy, progression, tuning |
+| F20-LEVELDESIGN | Level Designer | Worlds, scripting, lighting |
 
 ## Relationship to Hive
 
-```
-Shared Foundation (Orchestration, MCP, Dashboard, Knowledge Base, Consensus)
-├── HIVE — Web/Fullstack (17 agents, React/Hono)
-└── FORGE — Game Dev (20 agents, Unreal/C++)
-```
+A relationship diagram from the sketch. It records an intended relationship only.
 
-~60% shared infrastructure. Different agent loadouts for different domains.
+```
+Sketch only
+├── HIVE — web/fullstack idea
+└── FORGE — game-dev role sketch (Unreal/C++ noted as the intended stack)
+```
 
 ## Current Status
 
-🚧 **Draft** — Architecture defined, implementation pending.
+🚧 **Draft** — February 2026 architecture sketch. No implementation.
 
 ## License
 

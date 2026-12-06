@@ -1,13 +1,15 @@
 # FORGE — Game Development AI Studio Architecture
 
+Früher Entwurf, Februar 2026 / Early draft, February 2026: architecture sketch only, no implementation. Kept as the starting point of a series of iterations.
+
 **Version:** 1.0.0  
 **Date:** 2026-02-14  
-**Status:** DEFINITIVE ARCHITECTURE DOCUMENT  
-**Based on:** Hive v6.0.0 architecture adapted for game development  
-**Scope:** Complete AI Game Development Studio with 20 agents  
+**Status:** Draft — architecture sketch, February 2026. No implementation.  
+**Based on:** Hive, named as a related idea. No Hive code and no shared infrastructure are in this repository.  
+**Scope:** Planned design of a game-development studio with 20 planned roles  
 
-> **FORGE is a complete AI game development studio implemented as a 20-agent AI ecosystem.**  
-> **All enhancement features integrated. No MVP. No progressive scaling. Complete game development environment from day one.**
+> **This document sketches a planned game-development studio with 20 planned roles.**  
+> **The sections below are design notes. No feature in this file is implemented.**
 
 ---
 
@@ -15,7 +17,7 @@
 
 - [Part 0: Product Case](#part-0-product-case)
 - [Part 1: Vision & Principles](#part-1-vision--principles)
-- [Part 2: The Game Development Team (20 Agents)](#part-2-the-game-development-team-20-agents)
+- [Part 2: The Game Development Team (20 Planned Roles)](#part-2-the-game-development-team-20-planned-roles)
 - [Part 3: Game Development Tech Stack](#part-3-game-development-tech-stack)
 - [Part 4: Game Architecture & Pipeline](#part-4-game-architecture--pipeline)
 - [Part 5: Game Development Process](#part-5-game-development-process)
@@ -25,6 +27,7 @@
 - [Part 9: Infrastructure & Operations](#part-9-infrastructure--operations)
 - [Part 10: Integrated Game Development Systems](#part-10-integrated-game-development-systems)
 - [Part 11: Platform & Publishing](#part-11-platform--publishing)
+- [Part 12: Collaborative Multi-Human Development Model](#part-12-collaborative-multi-human-development-model)
 
 ---
 
@@ -38,7 +41,7 @@ Game development is fundamentally more complex than traditional software:
 
 1. **Multi-disciplinary expertise gap.** Games require C++ engine programming, 3D graphics, physics simulation, AI behavior, networking, audio design, level design, game balance, narrative design, platform certification, and live operations. No single person can master all domains at AAA quality levels.
 
-2. **Asset production bottleneck.** Modern games require thousands of 3D models, textures, animations, sound effects, music tracks, and level assets. Asset creation is traditionally the biggest bottleneck in game development, requiring large art teams.
+2. **Asset-creation bottleneck.** Modern games require thousands of 3D models, textures, animations, sound effects, music tracks, and level assets. Asset creation is traditionally the biggest bottleneck in game development, requiring large art teams.
 
 3. **Performance criticality.** Games must maintain 60fps (16ms frame budget) with complex real-time systems. Performance issues that would be acceptable in web applications can make games unplayable.
 
@@ -74,34 +77,32 @@ Game development is fundamentally more complex than traditional software:
 
 ## FORGE Value Proposition
 
-> **FORGE gives game developers and indie studios the development capacity and expertise of a 20-person AAA game development team — persistent AI agents that specialize in every game development discipline, work together seamlessly, and continuously improve their craft.**
+> **The sketch describes 20 planned roles for game-development disciplines. Those roles are not running agents.**
 
-| Dimension | Solo/Small Team | FORGE (20-Agent Team) | Large Studio | 
+| Dimension | Solo/Small Team | FORGE (20 planned roles) | Large Studio | 
 |-----------|-----------------|---------------------|-------------|
-| **Expertise Coverage** | 1-3 disciplines | All 12 game dev disciplines | All disciplines |
-| **Development Speed** | 1x baseline | 5-10x for systems, 2-3x overall | 10-20x |
+| **Expertise Coverage** | 1-3 disciplines | The 20 planned roles in Part 2 | Many disciplines |
 | **Quality Consistency** | Variable, expertise gaps | Professional standards across all areas | High |
 | **Platform Support** | 1-2 platforms | All major platforms | All platforms |
 | **Live Operations** | Manual, limited | Automated monitoring & updates | Full ops teams |
-| **Cost/month** | $0-500 (tools only) | $2,000-5,000 | $500,000-2,000,000 |
 
 ### Game Development Differentiators
 
-1. **Complete Game Dev Pipeline.** From game design document through platform certification to live operations. Every stage covered by specialized agents.
+1. **Planned game-dev pipeline.** The sketch notes a path from the game design document through platform certification toward live operations, assigned to planned roles.
 
-2. **Real-time Performance Focus.** F14-CHAOS agent stress-tests games under extreme conditions. F19-BALANCE agent continuously monitors game balance through telemetry.
+2. **Real-time Performance Focus.** The sketch assigns extreme-condition stress tests to F14-CHAOS and balance monitoring to F19-BALANCE.
 
-3. **Multi-Platform Expertise.** F16-PORTING agent handles platform-specific optimizations for PC, console, and mobile.
+3. **Multi-Platform Expertise.** The sketch assigns platform-specific optimization for PC, console, and mobile to F16-PORTING.
 
-4. **Live Service Operations.** F9-LIVEOPS agent manages game servers, matchmaking, and live content updates.
+4. **Live Service Operations.** The sketch assigns game servers, matchmaking, and live content updates to F9-LIVEOPS.
 
-5. **Advanced Game AI.** F4-GAMEPLAY agent implements sophisticated game AI behaviors and player progression systems.
+5. **Advanced Game AI.** The sketch assigns game AI behaviors and player progression to F4-GAMEPLAY.
 
-6. **Professional Asset Pipeline.** F6-PIPELINE agent automates asset cooking, build processes, and platform packaging.
+6. **Professional Asset Pipeline.** The sketch assigns asset cooking, builds, and platform packaging to F6-PIPELINE.
 
 ### Gaming Industry Context
 
-**Traditional Game Development Challenges:**
+**Traditional Game Development Challenges (industry estimates, not results from this draft):**
 - **Art Pipeline Bottleneck:** 70% of game development time spent on asset creation
 - **Platform Fragmentation:** Each platform requires specialized knowledge and optimization
 - **Crunch Culture:** Industry notorious for unsustainable working conditions
@@ -111,7 +112,7 @@ Game development is fundamentally more complex than traditional software:
 **FORGE Solutions:**
 - **AI-Assisted Asset Creation:** Procedural generation, AI texture synthesis, automated LOD creation
 - **Platform Automation:** Automated testing and optimization across all target platforms  
-- **Sustainable Development:** AI agents don't burnout, work 24/7, maintain consistent quality
+- **Sustainable Development:** Planned roles are described as working without crunch. None of them run here.
 - **Risk Mitigation:** Rapid prototyping and playtesting reduces project failure risk
 - **Maintainable Systems:** Architecture-first approach prevents technical debt accumulation
 
@@ -119,55 +120,17 @@ Game development is fundamentally more complex than traditional software:
 
 | Competitor | Closest Match | Why FORGE Is Different |
 |-----------|---------------|----------------------|
-| **Unity + AI Tools** | Integrated development environment | Unity provides tools, not teammates. FORGE provides a complete development team. |
-| **Unreal Engine** | Professional game engine | Engine handles rendering/physics. FORGE handles design, implementation, testing, deployment, operations. |
-| **Game Development Studios** | Full-service game development | Human teams are expensive, slow to hire/train, and geographically constrained. AI teams scale instantly. |
+| **Unity + AI Tools** | Integrated development environment | Unity provides tools. This sketch describes a planned roster, not a team that exists. |
+| **Unreal Engine** | Professional game engine | An engine handles rendering and physics. The sketch assigns design, implementation, testing, deployment, and operations to planned roles. |
+| **Game Development Studios** | Full-service game development | Human hiring is slow and costly. This sketch does not claim that a planned roster would scale. |
 | **GitHub Copilot for Games** | AI coding assistance | Code completion vs. complete game development expertise including design, art, audio, QA. |
 | **Procedural Generation Tools** | Automated content creation | Single-domain tools vs. multi-disciplinary game development team coordination. |
 
-**Why build instead of buy?** No existing solution provides a complete AI game development team. Game engines provide technology foundations. AI coding tools provide implementation assistance. But none provide the multi-disciplinary expertise coordination needed for complete game development.
-
-## Cost Model & ROI
-
-### Monthly Operational Costs
-
-| Component | Light ($2,100/mo) | Moderate ($4,200/mo) | Heavy ($7,800/mo) |
-|-----------|:---:|:---:|:---:|
-| Opus 4.6 (8 agents) | $800 (1h/agent/day) | $2,000 (2.5h/agent/day) | $4,000 (5h/agent/day) |
-| Codex 5.3 (6 agents) | $300 | $500 | $800 |
-| Gemini 3 Pro (6 agents) | $150 | $400 | $800 |
-| Game Infrastructure | $200 | $400 | $600 |
-| Asset Storage & CDN | $300 | $500 | $800 |
-| Development Tools | $150 | $300 | $600 |
-| Game Servers (dev/staging) | $200 | $600 | $1,200 |
-
-### Game Development ROI Analysis
-
-**Compared to Human Team:**
-- **Solo Developer:** 18-36 months for indie game → 4-8 months with FORGE
-- **Small Studio (5 people):** $50,000-100,000/month → $4,200/month at moderate usage  
-- **Outsourced Development:** $200,000-500,000 for complete game → $25,000-50,000 with FORGE
-- **Break-even:** First shipped game pays for 12-24 months of FORGE operation
-
-**Value Creation:**
-- **Time to Market:** 3-6x faster development cycles
-- **Quality Consistency:** Professional standards across all disciplines  
-- **Risk Reduction:** Rapid prototyping identifies problems early
-- **Scalability:** Team expertise scales with project complexity
-- **Knowledge Retention:** AI agents remember lessons across all projects
-
-### Budget Guidelines
-
-| Project Scope | Recommended Tier | Duration | Total Cost | Comparable Human Team |
-|---------------|------------------|----------|------------|----------------------|
-| **Mobile Puzzle Game** | Light | 3-4 months | $6,300-8,400 | $75,000-150,000 |
-| **2D Indie Platformer** | Moderate | 6-8 months | $25,200-33,600 | $200,000-400,000 |
-| **3D Action/RPG** | Heavy | 12-18 months | $93,600-140,400 | $800,000-2,000,000 |
-| **Multiplayer Game** | Heavy | 18-24 months | $140,400-187,200 | $1,500,000-3,000,000 |
+**Why build instead of buy?** The sketch looks for multi-disciplinary coordination that game engines and coding tools do not provide. This file only sketches that coordination.
 
 ## Supported Game Types
 
-FORGE capabilities are optimized for different game genres based on AI agent strengths:
+The sketch names genres a later iteration might suit. No genre support is implemented:
 
 ### Tier 1: Optimal AI Support
 - **Strategy Games:** Systems-heavy, data-driven balancing, minimal asset dependency
@@ -188,7 +151,7 @@ FORGE capabilities are optimized for different game genres based on AI agent str
 - **Open World Games:** Massive asset requirements, world building complexity
 - **VR Games:** Platform-specific optimization, motion design
 
-**Note:** Asset-heavy games require more human collaboration for 3D modeling, character animation, and environmental art. FORGE provides strong technical implementation but visual asset creation remains primarily human-driven in v1.0.
+**Note:** Asset-heavy games would need more human collaboration for 3D modeling, character animation, and environmental art. This sketch includes no implementation. Visual asset creation is noted as primarily human-driven.
 
 ---
 
@@ -196,29 +159,31 @@ FORGE capabilities are optimized for different game genres based on AI agent str
 
 ## What FORGE IS
 
-FORGE is a **complete AI game development studio** realized as a team of 20 specialized AI agents, each running as a persistent OpenClaw instance with its own identity (SOUL.md), memory, skills, and tools. The team covers every discipline in professional game development — from game design and technical architecture through programming, art direction, audio, quality assurance, platform optimization, live operations, and continuous improvement.
+FORGE is a **sketch of a game-development studio** with the 20 planned roles in Part 2. None of those roles run. The roster is project leadership, game design, technical direction, gameplay programming, engine programming (including audio integration on F5-ENGINE), tools and pipeline, QA, security, live operations, documentation, code review, coaching, build automation, chaos testing, design challenge, porting, process audit (F17-TRANSPARENCY), narrative, balance, and level design (F20-LEVELDESIGN). There is no separate art-direction role and no separate audio role.
 
 ## Game Development Philosophy
 
-1. **Complete Multi-Disciplinary Team** — 20 agents covering every game development role plus advanced governance and intelligence capabilities. No gaps, no "later."
+These are intended rules for a later implementation. None of them are in force.
 
-2. **Game-First Technical Decisions** — Every architectural choice optimized for 60fps performance, real-time constraints, and player experience quality.
+1. **Planned roster** — The sketch lists 20 planned roles. None are staffed.
 
-3. **4-Eyes Principle for Game Code** — All C++ engine code reviewed by different agents, different model families. Game stability critical.
+2. **Game-first technical decisions** — Architectural choices would be judged against a 60fps frame target and player experience.
 
-4. **Platform-Native Development** — Each platform (PC, PlayStation, Xbox, Switch, Mobile) treated as first-class citizen with dedicated optimization.
+3. **4-eyes principle for game code** — C++ engine changes would be reviewed by a different planned role.
 
-5. **Performance Budget Enforcement** — 16ms frame budget at 60fps non-negotiable. Memory budgets per platform strictly enforced.
+4. **Platform-native development** — PC, PlayStation, Xbox, Switch, and mobile would each be a first-class target.
 
-6. **Live Service Ready** — Every game built with telemetry, live balancing, content updates, and operational monitoring from day one.
+5. **Performance budget** — A 16ms frame budget at 60fps would be the frame target. Per-platform memory budgets would be set before implementation.
 
-7. **Playtesting-Driven Development** — Automated playtesting with F7-QA agent plus human playtesting integration for game feel validation.
+6. **Live service as a later goal** — A later game would be planned with telemetry, live balancing, content updates, and monitoring. None of that is built here.
 
-8. **Procedural Content Leverage** — AI agents excel at systematic content generation. Leverage for level generation, quest creation, game balance.
+7. **Playtesting** — F7-QA would coordinate automated and human playtests.
 
-9. **Cross-Platform Excellence** — F16-PORTING agent ensures every game ships with platform-optimized experiences, not lowest-common-denominator compromises.
+8. **Procedural content** — Level generation, quests, and balance would be candidates for procedural help.
 
-10. **Sustainable Team Dynamics** — AI agents don't crunch, don't burnout, maintain consistent quality across long development cycles.
+9. **Cross-platform work** — F16-PORTING would be the planned role for platform-specific work.
+
+10. **Sustainable pace** — The sketch assumes planned roles would not be scheduled into crunch. No team is running.
 
 ## Game Development Requirements (NFRs)
 
@@ -256,56 +221,46 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 
 ---
 
-# Part 2: The Game Development Team (20 Agents)
+# Part 2: The Game Development Team (20 Planned Roles)
 
 ## Overview
 
-| ID | Callsign | Role | Model | CLI | Department |
-|----|----------|------|-------|-----|------------|
-| **Core Leadership (F1-F3)** |
-| F1 | **F1-COMMAND** | Producer / Project Director | Opus 4.6 | Claude Code | Management |
-| F2 | **F2-PRODUCT** | Game Designer | Opus 4.6 | Claude Code | Design |
-| F3 | **F3-ARCHITECT** | Technical Director | Opus 4.6 | Claude Code | Engineering |
-| **Engineering (F4-F6)** |
-| F4 | **F4-GAMEPLAY** | Gameplay Programmer | Codex 5.3 | Cursor Agent | Engineering |
-| F5 | **F5-ENGINE** | Engine Programmer | Codex 5.3 | Cursor Agent | Engineering |
-| F6 | **F6-PIPELINE** | Tools & Pipeline Engineer | Codex 5.3 | Cursor Agent | Engineering |
-| **Quality & Security (F7-F8)** |
-| F7 | **F7-QA** | QA Lead / Playtesting | Gemini 3 Pro | Gemini CLI | Quality |
-| F8 | **F8-SECURITY** | Security / Anti-Cheat Engineer | Opus 4.6 | Claude Code | Security |
-| **Operations & Infrastructure (F9-F13)** |
-| F9 | **F9-LIVEOPS** | Live Operations Engineer | Codex 5.3 | Cursor Agent | Operations |
-| F10 | **F10-DOCS** | Technical Writer / Documentation | Gemini 3 Pro | Gemini CLI | Documentation |
-| F11 | **F11-REVIEW** | Code Review Lead | Gemini 3 Pro | Gemini CLI | Quality |
-| F12 | **F12-OBSERVER** | Team Performance Coach | Opus 4.6 | Claude Code | Meta |
-| F13 | **F13-AUTOMATION** | Build & Automation Engineer | Opus 4.6 | Claude Code | Operations |
-| **Advanced Systems (F14-F17)** |
-| F14 | **F14-CHAOS** | Chaos Engineering (Game Servers) | Gemini 3 Pro | Gemini CLI | Quality |
-| F15 | **F15-ADVOCATE** | Devil's Advocate (Design Decisions) | Opus 4.6 | Claude Code | Quality |
-| F16 | **F16-PORTING** | Platform & Porting Specialist | Opus 4.6 | Claude Code | Engineering |
-| F17 | **F17-TRANSPARENCY** | Process Monitoring & Audit | Gemini 3 Pro | Gemini CLI | Meta |
-| **Content Creation (F18-F20)** |
-| F18 | **F18-NARRATIVE** | Narrative Designer | Opus 4.6 | Claude Code | Design |
-| F19 | **F19-BALANCE** | Game Balance Designer | Opus 4.6 | Claude Code | Design |
-| F20 | **F20-LEVELDESIGN** | Level Designer | Gemini 3 Pro | Gemini CLI | Content |
+Planned roles in the February 2026 sketch. The rows below are the design, not a running roster.
 
-### Model Distribution
-
-- **Opus 4.6 (10 agents):** F1, F2, F3, F8, F12, F13, F15, F16, F18, F19 — Complex reasoning, strategic decisions, architecture
-- **Codex 5.3 (6 agents):** F4, F5, F6, F9 — Fast C++ implementation, Unreal Engine expertise
-- **Gemini 3 Pro (4 agents):** F7, F10, F11, F14, F17, F20 — Analysis, documentation, testing, cost-effective specialized tasks
+| Label | Planned role | Focus |
+|-------|--------------|-------|
+| F1-COMMAND | Producer / Project Director | Project management, coordination |
+| F2-PRODUCT | Game Designer | Game concept, mechanics, GDD |
+| F3-ARCHITECT | Technical Director | Engine architecture, ECS, networking |
+| F4-GAMEPLAY | Gameplay Programmer | Player mechanics, AI, UI |
+| F5-ENGINE | Engine Programmer | C++ core, rendering, physics, audio integration |
+| F6-PIPELINE | Tools & Pipeline Engineer | Asset pipeline, CI/CD, packaging |
+| F7-QA | QA Lead / Playtesting | Testing, playtesting, profiling |
+| F8-SECURITY | Security / Anti-Cheat Engineer | Server authority, anti-cheat |
+| F9-LIVEOPS | Live Operations Engineer | Game servers, matchmaking, updates |
+| F10-DOCS | Technical Writer / Documentation | GDD, technical docs, postmortems |
+| F11-REVIEW | Code Review Lead | Quality gates, review court |
+| F12-OBSERVER | Team Performance Coach | Performance monitoring, coaching |
+| F13-AUTOMATION | Build & Automation Engineer | Build automation, testing pipelines |
+| F14-CHAOS | Chaos Engineering (Game Servers) | Stress testing, failure injection |
+| F15-ADVOCATE | Devil's Advocate (Design Decisions) | Challenge decisions constructively |
+| F16-PORTING | Platform & Porting Specialist | Cross-platform, console certification |
+| F17-TRANSPARENCY | Process Monitoring & Audit | Decision logging, audit trail |
+| F18-NARRATIVE | Narrative Designer | Story, dialogue, quests |
+| F19-BALANCE | Game Balance Designer | Economy, progression, tuning |
+| F20-LEVELDESIGN | Level Designer | Worlds, scripting, lighting |
 
 ### Department Structure
 
 ```
                     ┌──────────────────────────────────┐
                     │       F12-OBSERVER                │
-                    │   (Performance Coach — Opus 4.6)  │
+                    │   (Performance Coach)             │
                     └──────────────┬───────────────────┘
                                    │ observes all teams
                     ┌──────────────┴───────────────────┐
                     │       F1-COMMAND                   │
-                    │   (Producer — Opus 4.6)           │
+                    │   (Producer)                      │
                     └──┬──────┬─────────┬────────┬──────┘
           ┌────────────┴┐ ┌──┴───────┐ ┌┴──────┐ ┌┴─────────┐
           │   DESIGN    │ │ENGINEERING│ │QUALITY│ │OPERATIONS│
@@ -321,16 +276,16 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 
 ## Agent Detail Cards
 
+Each card is a planned role. The verbs below describe what that role would do. No role, dashboard, or log exists.
+
 ### F1-COMMAND — Producer / Project Director
-**Model:** Opus 4.6 | **CLI:** Claude Code  
-**Primary Role:** Project leadership, milestone planning, resource coordination, team communication. Game development project management with understanding of game production pipelines, platform certification timelines, and live service operational requirements.  
-**Game Development Specialization:** Familiar with game development stages (pre-production, production, alpha, beta, gold master, live service). Coordinates with platform certification processes. Manages game development budgets including platform licensing, middleware costs, marketing spend.  
-**Anti-scope:** Does NOT make design decisions (F2), technical architecture decisions (F3), or write production code.  
+**Primary Role:** Project leadership, milestone planning, resource coordination, team communication. Game development project management with understanding of game project pipelines, platform certification timelines, and live service operational requirements.  
+**Game Development Specialization:** Familiar with game development stages (concept, alpha, beta, gold master, live service). Coordinates with platform certification processes. Manages game development budgets including platform licensing, middleware costs, marketing spend.  
+**Anti-scope:** Does NOT make design decisions (F2), technical architecture decisions (F3), or ship game code.  
 **Review chain:** Reviewed by F12-OBSERVER | Reviews F2-PRODUCT milestones, F12-OBSERVER team reports  
 **Gaming Integration:** Coordinates with consensus engine for major game design decisions, receives chaos engineering reports from F14 about server stability, manages devil's advocate challenges from F15 for project scope decisions.
 
 ### F2-PRODUCT — Game Designer  
-**Model:** Opus 4.6 | **CLI:** Claude Code  
 **Primary Role:** Game design leadership, core gameplay systems design, player progression design, game economy design. Creates and maintains Game Design Document (GDD). Defines player experience goals and success metrics.  
 **Game Development Specialization:** Deep expertise in game design patterns (progression systems, engagement loops, difficulty curves, monetization strategies). Understands player psychology, game balance theory, and live service design patterns. Familiar with game analytics and telemetry interpretation.  
 **Anti-scope:** Does NOT implement gameplay code (F4), create level layouts (F20), or balance specific game values (F19).  
@@ -338,7 +293,6 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Gaming Integration:** Leverages shared knowledge base for game design patterns and competitive analysis, participates in consensus voting for core game design decisions, provides design context for devil's advocate challenges.
 
 ### F3-ARCHITECT — Technical Director  
-**Model:** Opus 4.6 | **CLI:** Claude Code (extended thinking: high)  
 **Primary Role:** Game technical architecture, engine architecture decisions, performance architecture, memory management architecture, networking architecture for multiplayer games. Defines technical constraints and performance budgets for all systems.  
 **Game Development Specialization:** Expert in game engine architecture (ECS, component systems, scene graphs), real-time performance optimization, memory allocation strategies, platform-specific technical requirements, graphics programming architecture, physics simulation architecture.  
 **Anti-scope:** Does NOT implement engine systems (F5), write gameplay code (F4), or handle build pipeline implementation (F6).  
@@ -346,47 +300,41 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Gaming Integration:** Participates in consensus engine voting for technical architecture decisions, responds to devil's advocate challenges with detailed technical justifications, leverages git history analyzer for technical architecture decision tracking.
 
 ### F4-GAMEPLAY — Gameplay Programmer  
-**Model:** Codex 5.3 | **CLI:** Cursor Agent  
 **Primary Role:** Gameplay system implementation in C++ and Blueprints, player character controllers, game AI behavior implementation, UI system implementation (UMG/Slate), input system implementation, player progression system implementation.  
 **Game Development Specialization:** Expert in Unreal Engine gameplay framework, Blueprint scripting, C++ gameplay programming, AI behavior trees, state machines, animation blueprints, input handling, game UI patterns, player controller implementation.  
 **Anti-scope:** Does NOT design core gameplay mechanics (F2), implement engine systems (F5), or create level content (F20).  
 **Review chain:** Reviewed by F3-ARCHITECT | Integration sign-off: F11-REVIEW  
-**Gaming Integration:** Can spawn additional instances for parallel gameplay system development, participates in knowledge transfer protocols for gameplay programming techniques, benefits from sentiment monitoring for workload optimization during intensive development phases.
+**Gaming Integration:** Would be able to spawn extra instances for parallel gameplay work, would share gameplay techniques, and would use sentiment notes during heavy phases.
 
 ### F5-ENGINE — Engine Programmer  
-**Model:** Codex 5.3 | **CLI:** Cursor Agent  
 **Primary Role:** Unreal Engine C++ programming, rendering system modifications, physics system customization, audio system integration, memory management optimization, performance optimization, custom engine modules, platform-specific optimizations.  
 **Game Development Specialization:** Expert in Unreal Engine 5 architecture, C++ template metaprogramming, graphics programming (shaders, rendering pipeline), physics programming, multi-threading, SIMD optimization, platform-specific compiler optimizations, engine profiling tools.  
 **Anti-scope:** Does NOT implement gameplay mechanics (F4), design system architecture (F3), or handle asset pipeline tools (F6).  
 **Review chain:** Reviewed by F3-ARCHITECT + F8-SECURITY | Integration sign-off: F11-REVIEW  
-**Gaming Integration:** All technical decisions logged through process transparency system, participates in knowledge sharing protocols for engine programming techniques, benefits from performance monitoring for optimization guidance.
+**Gaming Integration:** Technical decisions would be logged, engine techniques would be shared, and performance notes would guide optimization.
 
 ### F6-PIPELINE — Tools & Pipeline Engineer  
-**Model:** Codex 5.3 | **CLI:** Cursor Agent  
 **Primary Role:** Build system maintenance and optimization, asset cooking and packaging, platform-specific build configurations, automated testing pipeline, version control optimization for large binary assets, continuous integration for game development.  
 **Game Development Specialization:** Expert in Unreal Build Tool (UBT), Unreal Automation Tool (UAT), asset cooking optimization, platform SDK integration, build system optimization for large projects, binary asset versioning (Perforce/Git LFS), automated asset validation.  
 **Anti-scope:** Does NOT write game logic code, design system architecture, or create game content.  
 **Review chain:** Reviewed by F13-AUTOMATION | Integration sign-off: F11-REVIEW  
-**Gaming Integration:** Pipeline performance monitored in real-time health dashboard, build process changes tracked in git history analyzer, participates in chaos engineering resilience testing for build infrastructure.
+**Gaming Integration:** Pipeline performance would be watched on a health view, build changes would be tracked, and chaos tests would cover the build path. None of those views exist.
 
 ### F7-QA — QA Lead / Playtesting  
-**Model:** Gemini 3 Pro | **CLI:** Gemini CLI + Cursor Agent  
 **Primary Role:** Game testing strategy, automated testing implementation, playtesting coordination, game balance validation through testing, performance testing across hardware configurations, platform compliance testing, accessibility testing.  
 **Game Development Specialization:** Expert in game testing methodologies, automated gameplay testing, performance profiling, platform certification requirements, accessibility testing for games, multiplayer testing, load testing game servers.  
-**Anti-scope:** Does NOT implement production game code, perform security penetration testing, or make game design decisions.  
+**Anti-scope:** Does NOT ship game code, perform security penetration testing, or make game design decisions.  
 **Review chain:** Reviewed by F3-ARCHITECT (test strategy covers architecture)  
-**Gaming Integration:** Can spawn additional instances for comprehensive testing across multiple platforms, coordinates with chaos engineering for failure testing, participates in structured review as evidence provider for game stability claims.
+**Gaming Integration:** Would be able to spawn extra instances for multi-platform tests, would coordinate failure tests, and would supply evidence in a structured review.
 
 ### F8-SECURITY — Security / Anti-Cheat Engineer  
-**Model:** Opus 4.6 | **CLI:** Claude Code (1M context)  
 **Primary Role:** Game security architecture, anti-cheat system design and implementation, server authority validation, input validation for multiplayer games, cheat detection algorithms, secure networking protocols, platform security compliance.  
 **Game Development Specialization:** Expert in game security patterns, anti-cheat technologies (statistical analysis, behavioral analysis, memory protection), secure client-server communication, input validation, server authority patterns, platform security requirements.  
 **Anti-scope:** Does NOT implement gameplay features, handle general security (traditional web security), or manage live service operations.  
 **Review chain:** Reviewed by F3-ARCHITECT | Reviews F3, F4, F5, F9, F16  
-**Gaming Integration:** Serves as prosecutor in structured review court system for security decisions, coordinates with chaos engineering for security failure testing, participates in consensus engine for security architecture decisions.
+**Gaming Integration:** Would argue the security case in a structured review, would coordinate security failure tests, and would vote on security decisions.
 
 ### F9-LIVEOPS — Live Operations Engineer  
-**Model:** Codex 5.3 | **CLI:** Cursor Agent  
 **Primary Role:** Game server infrastructure, matchmaking system implementation, live content delivery systems, game telemetry collection and analysis, live game balancing support, server monitoring and alerting, CDN configuration for game assets.  
 **Game Development Specialization:** Expert in game server architectures, dedicated server implementation, matchmaking algorithms, game analytics implementation, live service infrastructure, CDN optimization for game assets, server performance monitoring.  
 **Anti-scope:** Does NOT implement core gameplay code, make game balance decisions, or design game architecture.  
@@ -394,7 +342,6 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Gaming Integration:** Integrates deployment metrics into health dashboard, coordinates with chaos engineering for infrastructure testing, monitors system health through advanced game-specific observability.
 
 ### F10-DOCS — Technical Writer / Documentation  
-**Model:** Gemini 3 Pro | **CLI:** Gemini CLI  
 **Primary Role:** Game Design Document maintenance, technical documentation for game systems, API documentation for game modules, player-facing documentation, platform certification documentation, code documentation standards enforcement.  
 **Game Development Specialization:** Expert in game design documentation standards, technical writing for game development, platform certification documentation requirements, player onboarding documentation, modding documentation if applicable.  
 **Anti-scope:** Does NOT write game code, make architectural decisions, or create game content.  
@@ -402,23 +349,20 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Gaming Integration:** Documentation stored in shared knowledge base with semantic search, participates in knowledge transfer protocols, leverages process transparency for accurate decision documentation.
 
 ### F11-REVIEW — Code Review Lead  
-**Model:** Gemini 3 Pro | **CLI:** Gemini CLI + Claude Code  
 **Primary Role:** Code quality assurance specifically for game development, performance-critical code review, memory management validation, real-time system code review, cross-platform code review, integration testing coordination.  
 **Game Development Specialization:** Expert in game code quality standards, real-time performance code patterns, memory allocation patterns for games, platform-specific code review requirements, game-specific code security patterns.  
-**Anti-scope:** Does NOT write production game code, make architectural decisions, or implement fixes directly.  
+**Anti-scope:** Does NOT ship game code, make architectural decisions, or implement fixes directly.  
 **Review chain:** Reviewed by F12-OBSERVER  
-**Gaming Integration:** Serves as judge in structured review court system, integrates with consensus engine for quality decisions, leverages performance monitoring data for review prioritization with game-specific metrics.
+**Gaming Integration:** Would judge a structured review, would use consensus for quality decisions, and would prioritize reviews from performance notes.
 
 ### F12-OBSERVER — Team Performance Coach  
-**Model:** Opus 4.6 | **CLI:** Claude Code (extended thinking: high)  
 **Primary Role:** Team performance monitoring with game development focus, development process optimization, communication analysis between game development disciplines, retrospective facilitation, conflict resolution, game development workflow optimization.  
 **Game Development Specialization:** Understanding of game development team dynamics, game development milestone pressure, crunch prevention, interdisciplinary coordination challenges in game development, game development-specific performance metrics.  
-**Anti-scope:** Does NOT write production code or implement recommendations directly. Advisory and coaching only.  
+**Anti-scope:** Does NOT ship game code or implement recommendations directly. Advisory and coaching only.  
 **Review chain:** Reviewed by F1-COMMAND | Observes ALL agents (read-only)  
-**Gaming Integration:** Orchestrates health dashboard with game development metrics, integrates sentiment monitoring for game development stress patterns, provides performance coaching, coordinates self-evaluation processes, manages knowledge transfer protocols.
+**Gaming Integration:** Would run a health view, would watch stress patterns, would coach, and would run self-evaluation and knowledge transfer. None of that runs now.
 
 ### F13-AUTOMATION — Build & Automation Engineer  
-**Model:** Opus 4.6 | **CLI:** Claude Code + Cursor Agent  
 **Primary Role:** Build automation strategy and implementation, deployment pipeline design for game releases, automated testing coordination, continuous integration optimization for game projects, release process automation, platform submission automation.  
 **Game Development Specialization:** Expert in game development CI/CD patterns, platform-specific build automation, automated game testing, release automation for multiple platforms, build optimization for game projects, automated asset validation.  
 **Anti-scope:** Does NOT write game logic code, manage game infrastructure directly, or set security policies.  
@@ -426,17 +370,15 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Gaming Integration:** Automation workflows tested through chaos engineering scenarios, integrates with health dashboard for build pipeline monitoring, participates in process transparency for automation decision tracking.
 
 ### F14-CHAOS — Chaos Engineering (Game Servers)  
-**Model:** Gemini 3 Pro | **CLI:** Gemini CLI  
 **Primary Role:** Game system resilience testing through controlled failure injection specifically designed for game development challenges. Tests game server stability, network interruption handling, high player load scenarios, memory pressure situations, platform-specific failure modes.  
 **Game Development Specialization:** Expert in game-specific failure modes (network lag spikes, memory pressure from asset loading, GPU throttling, physics system overload, AI system performance degradation, multiplayer desynchronization scenarios).  
 **Integration:** Game development workflow orchestration, game performance monitoring, SWIM Protocol for game server failure detection  
-**Safety:** Staging-only with triple environment verification. NEVER touches production game servers.  
-**Anti-scope:** NEVER touches production. Does NOT write production game code or modify game system configuration.  
+**Safety:** A later test would stay on a staging copy and would not touch a live game server. This draft has no servers.  
+**Anti-scope:** Would not touch a live game, would not ship game code, and would not change a live system configuration.  
 **Review chain:** Reviewed by F8-SECURITY + F9-LIVEOPS | All chaos experiments require pre-approval  
 **Key Capabilities:** Game server stress testing, network chaos injection, GPU throttle simulation, player load testing, game balance chaos scenarios.
 
 ### F15-ADVOCATE — Devil's Advocate (Design Decisions)  
-**Model:** Opus 4.6 | **CLI:** Claude Code  
 **Primary Role:** Strategic game design criticism and alternative generation. Challenges major game design decisions before implementation with concrete alternatives. Questions fundamental game design assumptions to strengthen final decisions.  
 **Game Development Specialization:** Expert in game design patterns, understanding of player psychology, game market analysis, monetization model analysis, platform-specific design considerations, competitive game analysis.  
 **Integration:** Confidence-weighted challenge system integrated with Game Design Document (GDD) process. Mandatory integration with consensus engine for Critical game design decisions.  
@@ -445,7 +387,6 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Key Capabilities:** Game design challenge system, alternative game design generation, steel-man argument construction, player experience impact analysis, competitive analysis integration.
 
 ### F16-PORTING — Platform & Porting Specialist  
-**Model:** Opus 4.6 | **CLI:** Claude Code  
 **Primary Role:** Multi-platform optimization and porting expertise. Handles platform-specific optimizations for PC, PlayStation, Xbox, Nintendo Switch, and mobile platforms. Platform certification process management and compliance validation.  
 **Game Development Specialization:** Expert in platform-specific development requirements, console development kits, mobile optimization, platform certification processes, controller input systems, platform-specific performance requirements, store submission processes.  
 **Integration:** Platform-specific knowledge base integration, process transparency for porting decisions, consensus engine participation for platform strategy decisions.  
@@ -454,16 +395,14 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Key Capabilities:** Platform optimization analysis, certification requirement compliance, platform-specific feature implementation, performance profiling per platform, store submission preparation.
 
 ### F17-TRANSPARENCY — Process Monitoring & Audit  
-**Model:** Gemini 3 Pro | **CLI:** Gemini CLI  
 **Primary Role:** Real-time agent decision logging and audit trail maintenance specifically for game development processes. Maintains immutable records of game design decisions, technical architecture choices, platform-specific decisions.  
 **Game Development Specialization:** Understanding of game development decision criticality, platform certification audit requirements, design decision impact tracking, technical decision consequences in game development context.  
-**Integration:** EventStore for immutable decision logging, WebSocket streaming for real-time transparency, React-based debugging interface, integration with existing OpenClaw session logs  
-**Anti-scope:** Does NOT influence decisions or write production code. Monitoring and logging only.  
+**Integration:** An immutable decision log, a debugging view, and streaming would be planned. No session logs exist.  
+**Anti-scope:** Does NOT influence decisions or ship game code. Monitoring and logging only.  
 **Review chain:** Reviewed by F12-OBSERVER | Audit procedures reviewed by F8-SECURITY  
 **Key Capabilities:** Immutable decision logging, reasoning replay, compliance reporting, game development audit trail maintenance, platform certification audit support.
 
 ### F18-NARRATIVE — Narrative Designer  
-**Model:** Opus 4.6 | **CLI:** Claude Code  
 **Primary Role:** Game narrative design, dialogue system design, character development, quest design, branching narrative structures, localization planning, narrative integration with gameplay systems.  
 **Game Development Specialization:** Expert in interactive storytelling, dialogue system implementation patterns, narrative branching algorithms, character development arcs, quest design patterns, narrative pacing in interactive media, localization for games.  
 **Integration:** Shared knowledge base for narrative patterns and character archetypes, consensus engine participation for major narrative decisions, knowledge transfer protocols for narrative techniques.  
@@ -472,7 +411,6 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Key Capabilities:** Interactive narrative design, character development systems, dialogue tree design, quest generation algorithms, localization strategy, narrative-gameplay integration planning.
 
 ### F19-BALANCE — Game Balance Designer  
-**Model:** Opus 4.6 | **CLI:** Claude Code  
 **Primary Role:** Game economy design, progression system balancing, difficulty curve optimization, multiplayer balance analysis, live service balancing, monetization balance, player engagement optimization through game balance.  
 **Game Development Specialization:** Expert in game balance mathematics, statistical analysis of player behavior, economic modeling for games, progression curve mathematics, multiplayer balancing algorithms, A/B testing for game balance, telemetry analysis for balance decisions.  
 **Integration:** Live telemetry analysis, player behavior analytics, automated balance testing, consensus engine participation for major balance changes.  
@@ -481,7 +419,6 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 **Key Capabilities:** Mathematical game balance analysis, progression system optimization, economic modeling, multiplayer balance algorithms, live balance monitoring, player behavior analysis.
 
 ### F20-LEVELDESIGN — Level Designer  
-**Model:** Gemini 3 Pro | **CLI:** Gemini CLI  
 **Primary Role:** Level layout design, environment scripting, lighting design, pacing analysis for levels, world building coordination, level optimization for performance, procedural level generation where applicable.  
 **Game Development Specialization:** Expert in level design principles, environment storytelling, pacing analysis, lighting techniques, level optimization, procedural generation algorithms, world building consistency, player flow through levels.  
 **Integration:** Shared knowledge base for level design patterns, knowledge transfer protocols for level design techniques, procedural generation integration where applicable.  
@@ -499,7 +436,7 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 # Enhanced Game Development Handoff Protocol
 handoff:
   trigger: "Game feature status change + artifacts ready"
-  notification: "sessions_send + Discord mention + FORGE MCP status update + Game Status Broadcasting"
+  notification: "a planned direct message + Discord mention + FORGE MCP status update + Game Status Broadcasting"
   artifacts: "Clear artifact locations with access verification + Game Knowledge Base integration"
   acceptance_criteria: "Explicit handoff checklist per stage + game quality gate validation"
   performance_validation: "Frame time budget validation + platform-specific testing"
@@ -599,7 +536,7 @@ steps:
 
 ## Game Development Architecture Patterns
 
-The FORGE game architecture is built on proven game development patterns optimized for AI agent collaboration and multi-platform deployment.
+The sketch notes common game development patterns for the planned roles and for multi-platform deployment. Those notes are design notes only, and they are not implemented here.
 
 ### Entity Component System (ECS) Foundation
 
@@ -709,7 +646,7 @@ namespace FORGE::Networking {
         }
     };
     
-    // Client Prediction (F4-GAMEPLAY implemented)
+    // Client Prediction (planned F4-GAMEPLAY responsibility)
     class GameClient {
         void PredictPlayerMovement(PlayerInput input) {
             // Local prediction for responsiveness
@@ -1009,12 +946,12 @@ Game Knowledge → Dynamic → Court → Chaos → Health → Transparency
 
 **Game Development Milestone gates:**
 - **M1 (Prototype):** Core mechanics playable + Chaos testing for basic stability
-- **M2 (Alpha):** All core features implemented + Game health validation for performance
+- **M2 (Alpha):** Core features would be in place, plus a health check for performance
 - **M3 (Beta):** Platform optimization complete + Consensus for platform readiness decisions
 - **M4 (Gold Master):** Certification ready + Transparency audit trail complete for platform submission
-- **M5 (Live Service):** Post-launch operations active + Comprehensive monitoring and live balance systems operational
+- **M5 (Live Service):** Post-launch operations, monitoring, and live balance would be the goal. None of that runs in this draft.
 
-**Game Development Enhanced Key Metrics:**
+**Game Development Enhanced Key Metrics (design targets only, not measured results):**
 
 | Metric | Target | Game Development Enhancement |
 |--------|--------|------------------------------|
@@ -1195,13 +1132,13 @@ game_incident_response:
 ### Enhanced Rate Limit Management for Game Development
 
 - **Per channel:** 5 messages / 5 seconds → separate channels per game development department
-- **20 agents × ~6 updates/min** = 120/min vs capacity 600/min across 8 channels = **5x headroom**
+- **Design estimate:** 20 planned roles × ~6 updates/min = 120/min vs a noted capacity of 600/min across 8 channels
 - **Edit over post:** Game status panels use message editing for live updates + game status broadcasting optimization
 - **Game intelligent filtering:** Game status broadcasting prevents information overload through game-specific relevance scoring
 
-## OpenClaw sessions_send Protocol for Game Development (Enhanced)
+## Planned role-to-role handoff
 
-Game development-specific agent-to-agent coordination:
+A later implementation would pass a handoff note like the template below. Nothing sends messages in this draft:
 
 ```markdown
 ## Game Handoff: [Source Agent] → [Target Agent]
@@ -1245,41 +1182,41 @@ game_status_broadcasting:
 
 | Tier | Channel | When | Game Development Enhancement |
 |------|---------|------|------------------------------|
-| 🔴 Urgent | Telegram (immediate) | Game server down, platform certification failure, game-breaking bug in production, game consensus deadlock | Game sentiment crisis alerts, game chaos scenario failures |
+| 🔴 Urgent | Telegram (immediate) | Game server down, platform certification failure, game-breaking bug after release, game consensus deadlock | Game sentiment crisis alerts, game chaos scenario failures |
 | 🟡 Important | Discord #notifications | Game milestone complete, platform build ready, game consensus decisions | Game health threshold breaches, game knowledge milestones |
 | 🔵 Informational | Discord #team-observer | Weekly game metrics, retrospective, game performance coaching | Game self-evaluation summaries, game knowledge insights |
 | ⚪ Silent | Game Dashboard only | Routine game status, test results, daily game operations | Game health metrics, game status updates, game audit completions |
 
 ## Game Development Agent Identity (Discord Webhooks Enhanced)
 
-| Agent | Emoji | Display Name | Game Development Specialization |
-|-------|-------|-------------|--------------------------------|
-| F1-COMMAND | 🎯 | Game Producer | Game milestone coordination, platform strategy |
-| F2-PRODUCT | 🎮 | Game Designer | Core gameplay design, player experience |
-| F3-ARCHITECT | 🏗️ | Technical Director | Game engine architecture, performance budgets |
-| F4-GAMEPLAY | ⚡ | Gameplay Programmer | Player mechanics, game systems implementation |
-| F5-ENGINE | 🔧 | Engine Programmer | C++ engine development, platform optimization |
-| F6-PIPELINE | 🔄 | Pipeline Engineer | Asset processing, build automation |
-| F7-QA | 🧪 | Game QA Lead | Game testing, playtesting coordination |
-| F8-SECURITY | 🛡️ | Security Engineer | Anti-cheat, game server security |
-| F9-LIVEOPS | 🚀 | Live Ops Engineer | Game servers, live service operations |
-| F10-DOCS | 📝 | Game Documentation | GDD maintenance, technical documentation |
-| F11-REVIEW | 👁️ | Game Code Review | Game code quality, performance review |
-| F12-OBSERVER | 🧠 | Team Coach | Game team performance, development process |
-| F13-AUTOMATION | 🤖 | Build Engineer | CI/CD, platform deployment automation |
-| F14-CHAOS | 💥 | Game Chaos Engineer | Game server stress testing, resilience |
-| F15-ADVOCATE | ⚖️ | Design Advocate | Game design challenge, alternative analysis |
-| F16-PORTING | 🎯 | Platform Specialist | Multi-platform optimization, certification |
-| F17-TRANSPARENCY | 🔍 | Process Monitor | Game decision audit, compliance tracking |
-| F18-NARRATIVE | 📖 | Narrative Designer | Story, dialogue, quest design |
-| F19-BALANCE | ⚖️ | Balance Designer | Game economy, progression, difficulty |
-| F20-LEVELDESIGN | 🌍 | Level Designer | Level layout, environment, pacing |
+| Agent | Emoji | Planned role | Focus |
+|-------|-------|--------------|-------|
+| F1-COMMAND | 🎯 | Producer / Project Director | Project management, coordination |
+| F2-PRODUCT | 🎮 | Game Designer | Game concept, mechanics, GDD |
+| F3-ARCHITECT | 🏗️ | Technical Director | Engine architecture, ECS, networking |
+| F4-GAMEPLAY | ⚡ | Gameplay Programmer | Player mechanics, AI, UI |
+| F5-ENGINE | 🔧 | Engine Programmer | C++ core, rendering, physics, audio integration |
+| F6-PIPELINE | 🔄 | Tools & Pipeline Engineer | Asset pipeline, CI/CD, packaging |
+| F7-QA | 🧪 | QA Lead / Playtesting | Testing, playtesting, profiling |
+| F8-SECURITY | 🛡️ | Security / Anti-Cheat Engineer | Server authority, anti-cheat |
+| F9-LIVEOPS | 🚀 | Live Operations Engineer | Game servers, matchmaking, updates |
+| F10-DOCS | 📝 | Technical Writer / Documentation | GDD, technical docs, postmortems |
+| F11-REVIEW | 👁️ | Code Review Lead | Quality gates, review court |
+| F12-OBSERVER | 🧠 | Team Performance Coach | Performance monitoring, coaching |
+| F13-AUTOMATION | 🤖 | Build & Automation Engineer | Build automation, testing pipelines |
+| F14-CHAOS | 💥 | Chaos Engineering (Game Servers) | Stress testing, failure injection |
+| F15-ADVOCATE | ⚖️ | Devil's Advocate (Design Decisions) | Challenge decisions constructively |
+| F16-PORTING | 🎯 | Platform & Porting Specialist | Cross-platform, console certification |
+| F17-TRANSPARENCY | 🔍 | Process Monitoring & Audit | Decision logging, audit trail |
+| F18-NARRATIVE | 📖 | Narrative Designer | Story, dialogue, quests |
+| F19-BALANCE | ⚖️ | Game Balance Designer | Economy, progression, tuning |
+| F20-LEVELDESIGN | 🌍 | Level Designer | Worlds, scripting, lighting |
 
 ---
 
 # Part 8: Skills & MCPs
 
-## Base Game Development Skills (All 20 Agents) - Enhanced
+## Base Game Development Skills (20 planned roles)
 
 | ID | Skill | Purpose | Game Development Enhancement |
 |----|-------|---------|------------------------------|
@@ -1315,7 +1252,7 @@ game_status_broadcasting:
 
 | MCP Server | Critical For | Useful For | Game Development Enhancement |
 |------------|-------------|------------|------------------------------|
-| **FORGE MCP** | ALL 20 agents | — | Extended with game consensus, game broadcasting, game transparency |
+| **FORGE MCP** | All 20 planned roles | — | Extended with game consensus, game broadcasting, game transparency |
 | **GitHub/Perforce** | F4,F5,F6,F9,F11,F16 | F2,F3,F7,F8,F10,F12 | Game git history analysis integration |
 | **Qdrant MCP** | F12,F10,F15,F16 | F2,F3,F8 | Game semantic search capabilities |
 | **FalkorDB MCP** | F12,F17 | F3,F15,F16 | Game knowledge relationships, game consensus tracking |
@@ -1328,7 +1265,7 @@ game_status_broadcasting:
 
 ## FORGE MCP — Enhanced Game Development Coordination Backbone
 
-FORGE MCP extended with game development feature integration providing centralized coordination for all 20 agents via 40+ tools across 12 categories:
+The sketch describes a FORGE MCP that would coordinate all 20 planned roles, with 40+ tools across 12 categories. That MCP is not built here:
 
 ### Game Development Enhanced Tool Categories
 
@@ -1367,54 +1304,27 @@ FORGE MCP extended with game development feature integration providing centraliz
 
 # Part 9: Infrastructure & Operations
 
-## Current Infrastructure: Enhanced for Game Development
+## Planned infrastructure
 
-| Spec | Value | Game Development Enhancement |
-|------|-------|------------------------------|
-| CPU | Intel N150 (4 cores, Alder Lake-N) | Game health monitoring, sequential agent activation for game development |
-| RAM | 16GB (11GB available) | Enhanced memory profiling for 20 game development agents |
-| Running | OpenClaw, Game Development Tools, Docker (Game Services, OTBR, Graphiti), Tailscale | + Qdrant, InfluxDB, Enhanced FalkorDB, Game Telemetry |
-| Storage | Enhanced with game knowledge base, game audit logs | Game development vectors, audit trails, game performance metrics |
+A small always-on host would be required; sizing is to be decided. A cloud VM is the placeholder. No host is provisioned, and no runtime is installed.
 
-### Sequential Phase Activation for Game Development (20 Agents)
+### Sequential phase activation (20 planned roles)
 
-| Phase | Active Agents | Est. RAM | Game Development Features |
-|-------|---------------|----------|---------------------------|
-| P0-P1 (Game Design) | F1, F2, F3, F8, F15, F17 | ~800MB | Game challenges, game transparency |
-| P2 (Game Architecture) | +F12, F16 (8 total) | ~1.1GB | Enhanced coaching, platform analysis |
-| P3 (Game Implementation) | +F4, F5, F6, F13 (12 total) | ~1.8GB | Game spawning, game broadcasting |
-| P4-P5 (Game Quality) | +F7, F14 (14 total) | ~2.1GB | Game chaos testing, game structured review |
-| P6 (Game Integration) | +F9, F10, F11 (17 total) | ~2.6GB | Game operations coordination |
-| P7 (Game Content) | +F18, F19, F20 (20 total) | ~3.2GB | Full game development team coordination |
+A later project would bring planned roles in phases. This is a sequence, not a running schedule.
 
-**Game Development RAM profiling note:** Game development enhancements include additional memory overhead for game telemetry storage, game performance metrics, and game development relationships. Actual RAM profiling will be performed during Phase 0 bootstrap with full game development feature set.
-
-## Future: Mac Studio (Game Development Ready)
-
-Full concurrent execution of all 20 game development agents with complete game development feature set. All game infrastructure components running simultaneously with game development optimization.
-
-## Game Development Server (Enhanced)
-
-**Server:** Hetzner CPX31 (8GB RAM) → **Upgrade to CPX41 for full game development features**
-
-### Game Development Infrastructure Requirements
-
-| Component | Game Dev Requirement | CPX31 (8GB) | CPX41 (16GB) | Recommendation |
-|-----------|----------------------|-------------|--------------|----------------|
-| Game Portal + API | 1GB | ✅ | ✅ | Game development sufficient |
-| PostgreSQL + Game Audit | 1GB | ✅ | ✅ | With game audit tables |
-| Game Services + Workflows | 1GB | ✅ | ✅ | Game chaos integration |
-| **Qdrant Game Vector DB** | **2GB** | ⚠️ | ✅ | **Game knowledge base** |
-| **InfluxDB Game Time-Series** | **1GB** | ⚠️ | ✅ | **Game health metrics** |
-| **Enhanced FalkorDB Game** | **512MB** | ⚠️ | ✅ | **Game relationships** |
-| **Game Telemetry Services** | **1GB** | ⚠️ | ✅ | **Player behavior analysis** |
-| **Game Asset CDN Cache** | **512MB** | ⚠️ | ✅ | **Fast asset delivery** |
-| OS + System | 500MB | ✅ | ✅ | Base overhead |
-| **Total Estimated** | **~8GB** | **❌ At limit** | **✅ 8GB headroom** | **CPX41 Recommended** |
-
-**Game Development Upgrade Decision:** CPX41 (8 vCPU, 16GB RAM, €31.10/mo) recommended for full game development feature set with comfortable headroom for game servers and telemetry.
+| Phase | Planned roles | Notes |
+|-------|---------------|-------|
+| P0-P1 (Game Design) | F1, F2, F3, F8, F15, F17 | Design and audit roles |
+| P2 (Game Architecture) | add F12, F16 | Coaching and platform notes |
+| P3 (Game Implementation) | add F4, F5, F6, F13 | Gameplay, engine, pipeline, automation |
+| P4-P5 (Game Quality) | add F7, F14 | QA and chaos testing |
+| P6 (Game Integration) | add F9, F10, F11 | Live ops, docs, review |
+| P7 (Game Content) | add F18, F19, F20 | Narrative, balance, levels |
 
 ### Game Development Service Architecture
+
+These service names are a wishlist. None of them run.
+
 
 ```yaml
 game_development_services:
@@ -1457,7 +1367,7 @@ game_development_services:
 | Game InfluxDB metrics | 12h | 15min | Every 12h | Game health historical data |
 | Game FalkorDB relationships | 6h | 15min | Every 6h | Game knowledge relationships |
 | FORGE MCP database | 6h | 15min | Every 6h | Enhanced with game consensus votes |
-| Game Agent workspaces + SOUL.md | 24h | 15min | Nightly | Including game development specialized skills |
+| Game role workspaces and role notes | 24h | 15min | Nightly | Including game development specialized skills |
 | Game automation workflows | 24h | 30min | Nightly | Game chaos testing workflows |
 | Game telemetry data | 24h | 1h | Nightly | Player behavior and game balance data |
 | Platform certification data | 24h | 2h | Nightly | Platform compliance and certification history |
@@ -1476,7 +1386,7 @@ game_development_services:
 
 ## Enhanced Game Development Monitoring & Alerting
 
-### Game Agent Health (Enhanced with Game Development Metrics)
+### Game Agent Health (design thresholds only, not measured results)
 
 | Metric | WARN | ERROR | CRITICAL | Game Development Enhancement |
 |--------|------|-------|----------|------------------------------|
@@ -1563,8 +1473,8 @@ game_development_services:
 
 ### Game Development Implementation Architecture
 
-**Agent:** F14-CHAOS (Gemini 3 Pro) with specialized game chaos engineering skills  
-**Safety Model:** Staging-only with triple environment verification, never touches production game servers  
+**Agent:** F14-CHAOS with specialized game chaos engineering skills  
+**Safety Model:** A later test would stay on a staging copy and would not touch a live game server. This draft has no servers.  
 **Integration:** Game development workflow orchestration, game performance monitoring, SWIM Protocol failure detection
 
 ### 15 Core Game Development Chaos Scenarios
@@ -1595,7 +1505,7 @@ game_chaos_engineering_workflow:
   pre_execution_game_safety:
     game_environment_verification:
       - staging_only_check: "Triple verification: game server DNS, game DB connection, staging deployment markers"
-      - production_isolation: "Network-level blocks prevent production game server access"
+      - live_server_isolation: "A later test would block access to a live game server"
       - player_data_protection: "No real player data in staging chaos tests"
       
     game_scenario_approval:
@@ -1611,8 +1521,8 @@ game_chaos_engineering_workflow:
       - game_impact_assessment: "Measure blast radius and cascade effects on game systems"
       
     game_safety_circuits:
-      - automatic_abort: "If game recovery time exceeds 2x expected, auto-abort scenario"
-      - production_monitoring: "Any production game impact immediately terminates chaos test"
+      - automatic_abort: "If game recovery time exceeds twice the expected recovery time, auto-abort the scenario"
+      - live_game_monitoring: "Any impact on a live game would end the test"
       - human_override: "Game director can terminate any chaos scenario immediately"
       
   post_execution_game_analysis:
@@ -1629,17 +1539,13 @@ game_chaos_engineering_workflow:
 
 ### Game Development Business Impact
 
-- **50% faster game failure detection** through proactive game vulnerability discovery
-- **35% reduction in game MTTR** via automated game recovery procedure validation  
-- **Measurably antifragile game communication** between agents under game stress conditions
-- **Prevention of production game incidents** through systematic game resilience building
-- **Player experience protection** through comprehensive game failure scenario testing
+This draft does not claim a measured effect. A later chaos practice would look for failure modes before a game ships.
 
 ## G2: Devil's Advocate for Game Development (F15-ADVOCATE)
 
 ### Game Development Implementation Architecture
 
-**Agent:** F15-ADVOCATE (Opus 4.6) with strategic game design criticism and alternative generation skills  
+**Agent:** F15-ADVOCATE with strategic game design criticism and alternative generation skills  
 **Integration:** Mandatory challenge phase for critical game design decisions, Game Design Document integration, game consensus pre-validation
 
 ### Game Development Challenge Process Framework
@@ -1696,15 +1602,11 @@ game_devils_advocate_process:
 | **Game Economy** | Balance, monetization ethics, player value perception | "Loot boxes vs direct purchase: revenue vs player trust impact" |
 | **Platform Strategy** | Development resources, market reach, technical constraints | "PC-first vs mobile-first: development complexity vs market size" |
 | **Multiplayer Design** | Player interaction, toxicity prevention, server costs | "PvP vs PvE focus: competitive depth vs inclusive community building" |
-| **Narrative Integration** | Player agency, story coherence, localization complexity | "Branching narrative vs linear story: complexity vs production costs" |
+| **Narrative Integration** | Player agency, story coherence, localization complexity | "Branching narrative vs linear story: complexity versus what it would cost to build" |
 
 ### Game Development Success Metrics
 
-- **65% reduction** in "we should have designed differently" game development retrospective insights
-- **Enhanced GDD quality** with comprehensive "Game Alternatives Considered" sections  
-- **Improved game team decision-making** through structured game design debate and steel-man arguments
-- **Early game risk identification** before game implementation begins
-- **Player satisfaction correlation** with challenged vs non-challenged game design decisions
+This draft does not claim a measured effect for design challenges.
 
 ## G3: Game Health Dashboard (F12-OBSERVER Enhancement)
 
@@ -1712,7 +1614,7 @@ game_devils_advocate_process:
 
 **Integration:** F12-OBSERVER enhanced as central game health orchestrator  
 **Technology Stack:** Grafana + InfluxDB + Custom React components + WebSocket streaming + Game-specific metrics  
-**Data Sources:** All 20 agents + game infrastructure services + game development feature systems + game telemetry
+**Data Sources (planned):** All 20 planned roles, plus game infrastructure services, game-development feature systems, and game telemetry. None of these sources exist in this repository.
 
 ### Multi-Dimensional Game Health Monitoring
 
@@ -1810,17 +1712,17 @@ game_agent_performance_tracking:
 game_system_performance_analytics:
   
   game_coordination_intelligence:
-    game_handoff_optimization: "Game status broadcasting reduces handoff time by 45%"
-    game_parallel_work_maximization: "Game dynamic spawning increases throughput by 60-85%"
+    game_handoff_optimization: "Handoff time is not measured in this draft"
+    game_parallel_work_maximization: "Throughput is not measured in this draft"
     game_communication_efficiency: "Game intelligent filtering prevents information overload"
     
   game_quality_intelligence:
-    predictive_game_quality_analysis: "Game chaos testing prevents 70% of production game issues"
-    structured_game_review_effectiveness: "Game court system improves game defect detection by 35%"
-    game_consensus_quality_improvement: "Game decisions show 50% better long-term game outcomes"
+    predictive_game_quality_analysis: "No prevention rate is measured in this draft"
+    structured_game_review_effectiveness: "No detection rate is measured in this draft"
+    game_consensus_quality_improvement: "No outcome rate is measured in this draft"
     
   game_learning_intelligence:
-    game_knowledge_utilization_tracking: "Game usage correlates with 30% faster game problem solving"
+    game_knowledge_utilization_tracking: "No speed change is measured in this draft"
     cross_domain_game_learning_impact: "Game transfer protocols improve team capability breadth"
     institutional_game_memory_effectiveness: "Game history analysis reduces repeated game mistakes"
 ```
@@ -1831,9 +1733,11 @@ game_system_performance_analytics:
 
 ## Multi-Platform Game Development Strategy
 
-FORGE is designed for multi-platform game development from day one. F16-PORTING agent specializes in platform-specific optimization and certification processes.
+A later game would be planned for more than one platform. F16-PORTING would be the planned role for platform-specific optimization and certification. Nothing here is implemented.
 
 ### Primary Target Platforms
+
+Market-share figures in this table are industry estimates, not results from this draft.
 
 | Platform | Priority | Market Share | Key Requirements | F16-PORTING Responsibilities |
 |----------|:--------:|:------------:|------------------|------------------------------|
@@ -1861,7 +1765,7 @@ namespace FORGE::Platform {
         virtual void HandlePlatformEvents() = 0;
     };
     
-    // Steam implementation (F16-PORTING implemented)
+    // Steam implementation (planned F16-PORTING responsibility)
     class SteamPlatformAPI : public IPlatformAPI {
         bool Initialize() override {
             return SteamAPI_Init();
@@ -1923,7 +1827,7 @@ platform_certification_workflow:
 
 ### Platform Store Integration
 
-Each platform has specific store requirements and integration needs:
+Store revenue shares below are industry estimates, not results from this draft:
 
 | Platform Store | Key Integration | Revenue Share | F16-PORTING Responsibilities |
 |----------------|----------------|:-------------:|-------------------------------|
@@ -2083,41 +1987,43 @@ post_launch_content:
 
 # Part 12: Collaborative Multi-Human Development Model
 
-FORGE ist KEIN Solo-Tool. 3-5 Menschen arbeiten gemeinsam mit 20 AI Agents. Die Agents sind Multiplikatoren — sie geben jedem Teammitglied die Power eines ganzen Departments.
+This part is a planned collaboration model for a later iteration. No people and no agents work together in this draft.
+
+A later team of about 3–5 people would work with the 20 planned roles. Those roles would be meant to widen what each person could cover. That arrangement is not implemented.
 
 ## Human Team Roles
 
-FORGE definiert klare Rollen für die menschlichen Teammitglieder, wobei jeder Mensch mehrere Rollen haben kann und jede Rolle bestimmte Agents hat, die primär für sie arbeiten:
+The sketch would define human roles. A person could hold more than one role, and each role would have planned agents to work with:
 
 ### Creative Director (Vision, Art Direction, finale Entscheidungen)
 **Primary Agents:** F2-PRODUCT, F17-TRANSPARENCY, F18-NARRATIVE, F20-LEVELDESIGN
 - **Responsibilities:** Übergeordnete Vision, Art Direction, finale Design-Entscheidungen
 - **Decision Authority:** Veto-Recht bei Art/Vision-Entscheidungen
-- **Agent Interaction:** F2 implementiert Vision in Game Design Document, F18 entwickelt Narrative basierend auf Creative Direction
+- **Agent Interaction:** F2 would turn vision into a GDD. F18 would draft narrative from creative direction.
 
 ### Game Designer (Mechanics, Systems, Balance-Vorgaben)
 **Primary Agents:** F2-PRODUCT, F19-BALANCE, F4-GAMEPLAY
 - **Responsibilities:** Core Gameplay Mechanics, Systemdesign, Balance-Vorgaben
 - **Decision Authority:** Finale Entscheidung bei Gameplay Mechanics
-- **Agent Interaction:** F2 definiert Systeme, F19 balanciert basierend auf Telemetrie, F4 implementiert
+- **Agent Interaction:** F2 would define systems, F19 would propose balance from telemetry, and F4 would implement gameplay.
 
 ### Level Designer (World Building, Environment, Scripting)
 **Primary Agents:** F20-LEVELDESIGN, F18-NARRATIVE, F6-PIPELINE
 - **Responsibilities:** World Building, Level Layout, Environment Scripting
 - **Decision Authority:** Level Design und Pacing-Entscheidungen
-- **Agent Interaction:** F20 erstellt Layouts, F18 integriert Story-Elemente, F6 optimiert Asset-Pipeline
+- **Agent Interaction:** F20 would draft layouts, F18 would add story elements, and F6 would tend the asset pipeline.
 
 ### Playtester (Feedback, Bug Reports, Feel-Testing)
 **Primary Agents:** F7-QA, F19-BALANCE, F14-CHAOS
 - **Responsibilities:** Game Feel Testing, Bug Reporting, Player Experience Validation
 - **Decision Authority:** Priorität von Bugfixes basierend auf Player Impact
-- **Agent Interaction:** F7 automatisiert Testing, F14 stresst Systeme, F19 analysiert Balance-Feedback
+- **Agent Interaction:** F7 would automate tests, F14 would stress systems, and F19 would read balance feedback.
 
 ### Producer (Scope, Timeline, Prioritäten)
 **Primary Agents:** F1-COMMAND, F12-OBSERVER, F13-AUTOMATION
 - **Responsibilities:** Projektmanagement, Scope-Entscheidungen, Team-Koordination
 - **Decision Authority:** Finale Scope-Entscheidungen bei Deadlock
-- **Agent Interaction:** F1 koordiniert Milestones, F12 monitort Team-Performance, F13 automatisiert Prozesse
+- **Agent Interaction:** F1 would coordinate milestones, F12 would watch team pace, and F13 would automate build steps.
 
 ## Human-Agent Relationship Model
 
@@ -2153,10 +2059,10 @@ human_agent_relationships:
 ```
 
 ### Agent Response Hierarchy
-- **Agents reagieren primär auf ihren zugeordneten Menschen**
-- **Sekundäre Interaktion mit anderen Menschen nur mit Permission**
-- **Agent unsicher → fragt seinen zugeordneten Menschen**
-- **Konflikt zwischen Menschen → Eskalation an Producer oder Team Vote**
+- **A planned agent would respond first to the person assigned to that role**
+- **A response to someone else would require permission**
+- **An unsure agent would ask the person assigned to that role**
+- **A conflict between people would go to the producer or a team vote**
 
 ### Permission System
 ```yaml
@@ -2176,7 +2082,7 @@ permission_matrix:
 
 ## Discord as Shared Studio
 
-Discord ist nicht nur Agent-Kommunikation, sondern das SHARED WORKSPACE für das gesamte Team:
+Discord would be a shared workspace for people and planned roles, not only agent traffic. No server is set up:
 
 ### Channel-Struktur für Game Dev Team
 
@@ -2186,13 +2092,13 @@ Discord ist nicht nur Agent-Kommunikation, sondern das SHARED WORKSPACE für das
 - `#builds` — Automatische Build-Notifications, Download-Links
 
 **Design & Creative Channels:**
-- `#creative-vision` — Art Style, Mood Boards, Design Direction (Menschen diskutieren, Agents hören mit und F2/F18 reagieren)
-- `#game-design` — Mechanics, Systems, Balance (F2, F19 reagieren auf Diskussionen)
-- `#level-design` — World Building, Maps (F17 reagiert, F20 implementiert)
+- `#creative-vision` — Art Style, Mood Boards, Design Direction (people would discuss; F2 and F18 would be the planned roles that respond)
+- `#game-design` — Mechanics, Systems, Balance (F2 and F19 would be the planned roles that respond)
+- `#level-design` — World Building, Maps (F17 would log the discussion, F20 would be the planned level-design role)
 
 **Technical Channels:**
-- `#tech-discussion` — Engine, Architecture (F3, F5 reagieren auf technical discussions)
-- `#bug-reports` — Bug Tracking (F7-QA reagiert, strukturiert, prioritisiert)
+- `#tech-discussion` — Engine, Architecture (F3 and F5 would be the planned roles that respond)
+- `#bug-reports` — Bug Tracking (F7-QA would be the planned role that sorts and prioritizes reports)
 
 **Content Channels:**
 - `#art-assets` — Screenshots, Concept Art, References
@@ -2321,7 +2227,7 @@ FORGE erweitert das G5 (Consensus Engine) System für menschliche Teammitglieder
 ### Consensus Participants
 ```yaml
 consensus_participants:
-  agents: "All 20 FORGE agents participate in technical and implementation decisions"
+  agents: "All 20 planned roles would take part in technical and implementation decisions"
   humans: "All human team members participate in design and creative decisions"
   weighting:
     creative_director: "Veto power on art/vision decisions"
@@ -2398,7 +2304,7 @@ decision_logging:
 
 ## Längere Entwicklungszyklen
 
-Games ≠ Web Apps — FORGE ist optimiert für längere, milestone-basierte Entwicklungszyklen:
+Games differ from web apps. The sketch would use longer, milestone-based cycles. None of those cycles run:
 
 ### Milestone-Based Development
 ```yaml
@@ -2527,7 +2433,7 @@ scope_management:
 
 ## Shared Creative Vision
 
-Wie bleibt die Vision konsistent bei 3-5 Menschen + 20 Agents?
+How would a vision stay consistent if a later team of 3–5 people worked with the 20 planned roles?
 
 ### Vision Document
 ```yaml
@@ -2663,11 +2569,11 @@ onboarding_process:
     agent_introduction:
       - meet_primary_agents: "Introduction to assigned agents"
       - understand_workflows: "Learn how to work with AI agents"
-      - shadow_existing_workflows: "Observe current team member workflows"
+      - shadow_team_workflows: "Observe how a teammate works"
       
     first_contributions:
       - small_feature_assignment: "Non-critical feature for learning"
-      - pair_work: "Work alongside existing team member"
+      - pair_work: "Work alongside a teammate"
       - agent_collaboration: "Learn to direct and work with agents"
       
   month_1:
@@ -2688,12 +2594,12 @@ role_onboarding:
   game_designer:
     focus: "Mechanics understanding, system design, balance philosophy"
     agents: "Deep dive into F2, F19, F4 capabilities and current implementations"
-    first_task: "Design small mechanic that fits existing systems"
+    first_task: "Design a small mechanic that fits systems already chosen for that game"
     
   level_designer:
     focus: "World building, level flow, environmental storytelling"
     agents: "Deep dive into F20, F18, F6 capabilities"
-    first_task: "Create small level or area using existing assets"
+    first_task: "Create a small level or area from assets already chosen for that game"
     
   playtester:
     focus: "Feedback quality, testing methodology, player perspective"
@@ -2875,7 +2781,7 @@ communication_protocols:
   feedback_delivery:
     playtest_feedback: "Structured forms + immediate voice discussion"
     creative_feedback: "Constructive, specific, actionable"
-    technical_feedback: "Clear problem description + reproduction steps"
+    technical_feedback: "Clear problem description plus steps to reproduce"
 ```
 
 ### Communication Health Monitoring
@@ -2901,21 +2807,21 @@ communication_monitoring:
 
 ## Conclusion
 
-FORGE represents the next evolution of AI-assisted game development — a complete multi-agent AI game development studio capable of creating professional-quality games across all major platforms. By adapting the proven Hive architecture for game development, FORGE provides:
+FORGE is an early architecture sketch of a multi-agent game-development studio. Hive is a related idea named in this sketch. The sketch describes:
 
-- **Complete game development expertise** across all disciplines from design to live operations
-- **Multi-platform excellence** with dedicated platform optimization and certification management  
-- **Live service capabilities** for modern game development requirements
-- **Quality assurance systems** that ensure professional-grade output
-- **Continuous improvement mechanisms** that make the team smarter over time
+- **Planned role coverage** from design toward live operations
+- **Noted multi-platform work** for optimization and certification
+- **Noted live-service work** after launch
+- **Noted quality checks** in the planned roster
+- **Noted improvement loops** in the planned roster
 
-The 20-agent team covers every aspect of professional game development while maintaining the collaborative intelligence and quality standards that make AI agent teams superior to traditional development approaches.
+The 20 rows are planned roles in this sketch, not a team that exists.
 
 **FORGE — Where AI agents forge games that players love.**
 
 ---
 
-**Document Classification:** Definitive Architecture  
+**Document Classification:** Draft architecture sketch  
 **Last Updated:** 2026-02-14  
 **Next Review:** 2026-03-01  
 **Owner:** FORGE Development Team
