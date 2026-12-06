@@ -1,13 +1,15 @@
 # FORGE — Game Development AI Studio Architecture
 
+Früher Entwurf, Februar 2026 / Early draft, February 2026: architecture sketch only, no implementation. Kept as the starting point of a series of iterations.
+
 **Version:** 1.0.0  
 **Date:** 2026-02-14  
-**Status:** DEFINITIVE ARCHITECTURE DOCUMENT  
-**Based on:** Hive v6.0.0 architecture adapted for game development  
-**Scope:** Complete AI Game Development Studio with 20 agents  
+**Status:** Draft — architecture sketch, February 2026. No implementation.  
+**Based on:** Hive, named as a related idea. No Hive code and no shared infrastructure are in this repository.  
+**Scope:** Planned design of a game-development studio with 20 planned roles  
 
-> **FORGE is a complete AI game development studio implemented as a 20-agent AI ecosystem.**  
-> **All enhancement features integrated. No MVP. No progressive scaling. Complete game development environment from day one.**
+> **This document sketches a planned game-development studio with 20 planned roles.**  
+> **The sections below are design notes. No feature in this file is implemented.**
 
 ---
 
@@ -15,7 +17,7 @@
 
 - [Part 0: Product Case](#part-0-product-case)
 - [Part 1: Vision & Principles](#part-1-vision--principles)
-- [Part 2: The Game Development Team (20 Agents)](#part-2-the-game-development-team-20-agents)
+- [Part 2: The Game Development Team (20 Planned Roles)](#part-2-the-game-development-team-20-planned-roles)
 - [Part 3: Game Development Tech Stack](#part-3-game-development-tech-stack)
 - [Part 4: Game Architecture & Pipeline](#part-4-game-architecture--pipeline)
 - [Part 5: Game Development Process](#part-5-game-development-process)
@@ -74,9 +76,9 @@ Game development is fundamentally more complex than traditional software:
 
 ## FORGE Value Proposition
 
-> **FORGE gives game developers and indie studios the development capacity and expertise of a 20-person AAA game development team — persistent AI agents that specialize in every game development discipline, work together seamlessly, and continuously improve their craft.**
+> **The sketch describes 20 planned roles for game-development disciplines. Those roles are not running agents.**
 
-| Dimension | Solo/Small Team | FORGE (20-Agent Team) | Large Studio | 
+| Dimension | Solo/Small Team | FORGE (20 planned roles) | Large Studio | 
 |-----------|-----------------|---------------------|-------------|
 | **Expertise Coverage** | 1-3 disciplines | All 12 game dev disciplines | All disciplines |
 | **Development Speed** | 1x baseline | 5-10x for systems, 2-3x overall | 10-20x |
@@ -87,17 +89,17 @@ Game development is fundamentally more complex than traditional software:
 
 ### Game Development Differentiators
 
-1. **Complete Game Dev Pipeline.** From game design document through platform certification to live operations. Every stage covered by specialized agents.
+1. **Planned game-dev pipeline.** The sketch notes a path from the game design document through platform certification toward live operations, assigned to planned roles.
 
-2. **Real-time Performance Focus.** F14-CHAOS agent stress-tests games under extreme conditions. F19-BALANCE agent continuously monitors game balance through telemetry.
+2. **Real-time Performance Focus.** The sketch assigns extreme-condition stress tests to F14-CHAOS and balance monitoring to F19-BALANCE.
 
-3. **Multi-Platform Expertise.** F16-PORTING agent handles platform-specific optimizations for PC, console, and mobile.
+3. **Multi-Platform Expertise.** The sketch assigns platform-specific optimization for PC, console, and mobile to F16-PORTING.
 
-4. **Live Service Operations.** F9-LIVEOPS agent manages game servers, matchmaking, and live content updates.
+4. **Live Service Operations.** The sketch assigns game servers, matchmaking, and live content updates to F9-LIVEOPS.
 
-5. **Advanced Game AI.** F4-GAMEPLAY agent implements sophisticated game AI behaviors and player progression systems.
+5. **Advanced Game AI.** The sketch assigns game AI behaviors and player progression to F4-GAMEPLAY.
 
-6. **Professional Asset Pipeline.** F6-PIPELINE agent automates asset cooking, build processes, and platform packaging.
+6. **Professional Asset Pipeline.** The sketch assigns asset cooking, builds, and platform packaging to F6-PIPELINE.
 
 ### Gaming Industry Context
 
@@ -111,7 +113,7 @@ Game development is fundamentally more complex than traditional software:
 **FORGE Solutions:**
 - **AI-Assisted Asset Creation:** Procedural generation, AI texture synthesis, automated LOD creation
 - **Platform Automation:** Automated testing and optimization across all target platforms  
-- **Sustainable Development:** AI agents don't burnout, work 24/7, maintain consistent quality
+- **Sustainable Development:** Planned roles are described as working without crunch. None of them run here.
 - **Risk Mitigation:** Rapid prototyping and playtesting reduces project failure risk
 - **Maintainable Systems:** Architecture-first approach prevents technical debt accumulation
 
@@ -119,13 +121,13 @@ Game development is fundamentally more complex than traditional software:
 
 | Competitor | Closest Match | Why FORGE Is Different |
 |-----------|---------------|----------------------|
-| **Unity + AI Tools** | Integrated development environment | Unity provides tools, not teammates. FORGE provides a complete development team. |
-| **Unreal Engine** | Professional game engine | Engine handles rendering/physics. FORGE handles design, implementation, testing, deployment, operations. |
+| **Unity + AI Tools** | Integrated development environment | Unity provides tools. This sketch describes a planned roster, not a team that exists. |
+| **Unreal Engine** | Professional game engine | An engine handles rendering and physics. The sketch assigns design, implementation, testing, deployment, and operations to planned roles. |
 | **Game Development Studios** | Full-service game development | Human teams are expensive, slow to hire/train, and geographically constrained. AI teams scale instantly. |
 | **GitHub Copilot for Games** | AI coding assistance | Code completion vs. complete game development expertise including design, art, audio, QA. |
 | **Procedural Generation Tools** | Automated content creation | Single-domain tools vs. multi-disciplinary game development team coordination. |
 
-**Why build instead of buy?** No existing solution provides a complete AI game development team. Game engines provide technology foundations. AI coding tools provide implementation assistance. But none provide the multi-disciplinary expertise coordination needed for complete game development.
+**Why build instead of buy?** The sketch looks for multi-disciplinary coordination that game engines and coding tools do not provide. This file only sketches that coordination.
 
 ## Cost Model & ROI
 
@@ -188,7 +190,7 @@ FORGE capabilities are optimized for different game genres based on AI agent str
 - **Open World Games:** Massive asset requirements, world building complexity
 - **VR Games:** Platform-specific optimization, motion design
 
-**Note:** Asset-heavy games require more human collaboration for 3D modeling, character animation, and environmental art. FORGE provides strong technical implementation but visual asset creation remains primarily human-driven in v1.0.
+**Note:** Asset-heavy games would need more human collaboration for 3D modeling, character animation, and environmental art. This sketch includes no implementation. Visual asset creation is noted as primarily human-driven.
 
 ---
 
@@ -196,11 +198,11 @@ FORGE capabilities are optimized for different game genres based on AI agent str
 
 ## What FORGE IS
 
-FORGE is a **complete AI game development studio** realized as a team of 20 specialized AI agents, each running as a persistent OpenClaw instance with its own identity (SOUL.md), memory, skills, and tools. The team covers every discipline in professional game development — from game design and technical architecture through programming, art direction, audio, quality assurance, platform optimization, live operations, and continuous improvement.
+FORGE is a **sketch of a game-development studio**: 20 planned roles, each described with an intended identity, memory, skills, and tools. None of those roles run in this repository. The planned coverage runs from game design and technical architecture through programming, art direction, audio, quality assurance, platform optimization, live operations, and continuous improvement.
 
 ## Game Development Philosophy
 
-1. **Complete Multi-Disciplinary Team** — 20 agents covering every game development role plus advanced governance and intelligence capabilities. No gaps, no "later."
+1. **Planned multi-disciplinary roster** — 20 planned roles for game-development disciplines, plus governance and intelligence roles. The sketch lists them together. None are staffed.
 
 2. **Game-First Technical Decisions** — Every architectural choice optimized for 60fps performance, real-time constraints, and player experience quality.
 
@@ -256,9 +258,11 @@ FORGE is a **complete AI game development studio** realized as a team of 20 spec
 
 ---
 
-# Part 2: The Game Development Team (20 Agents)
+# Part 2: The Game Development Team (20 Planned Roles)
 
 ## Overview
+
+Planned roles in the February 2026 sketch. The rows below are the design, not a running roster.
 
 | ID | Callsign | Role | Model | CLI | Department |
 |----|----------|------|-------|-----|------------|
@@ -599,7 +603,7 @@ steps:
 
 ## Game Development Architecture Patterns
 
-The FORGE game architecture is built on proven game development patterns optimized for AI agent collaboration and multi-platform deployment.
+The sketch notes common game development patterns for the planned roles and for multi-platform deployment. Those notes are not a proven framework, and they are not implemented here.
 
 ### Entity Component System (ECS) Foundation
 
@@ -709,7 +713,7 @@ namespace FORGE::Networking {
         }
     };
     
-    // Client Prediction (F4-GAMEPLAY implemented)
+    // Client Prediction (planned F4-GAMEPLAY responsibility)
     class GameClient {
         void PredictPlayerMovement(PlayerInput input) {
             // Local prediction for responsiveness
@@ -1195,7 +1199,7 @@ game_incident_response:
 ### Enhanced Rate Limit Management for Game Development
 
 - **Per channel:** 5 messages / 5 seconds → separate channels per game development department
-- **20 agents × ~6 updates/min** = 120/min vs capacity 600/min across 8 channels = **5x headroom**
+- **Design estimate:** 20 planned roles × ~6 updates/min = 120/min vs a noted capacity of 600/min across 8 channels
 - **Edit over post:** Game status panels use message editing for live updates + game status broadcasting optimization
 - **Game intelligent filtering:** Game status broadcasting prevents information overload through game-specific relevance scoring
 
@@ -1315,7 +1319,7 @@ game_status_broadcasting:
 
 | MCP Server | Critical For | Useful For | Game Development Enhancement |
 |------------|-------------|------------|------------------------------|
-| **FORGE MCP** | ALL 20 agents | — | Extended with game consensus, game broadcasting, game transparency |
+| **FORGE MCP** | All 20 planned roles | — | Extended with game consensus, game broadcasting, game transparency |
 | **GitHub/Perforce** | F4,F5,F6,F9,F11,F16 | F2,F3,F7,F8,F10,F12 | Game git history analysis integration |
 | **Qdrant MCP** | F12,F10,F15,F16 | F2,F3,F8 | Game semantic search capabilities |
 | **FalkorDB MCP** | F12,F17 | F3,F15,F16 | Game knowledge relationships, game consensus tracking |
@@ -1328,7 +1332,7 @@ game_status_broadcasting:
 
 ## FORGE MCP — Enhanced Game Development Coordination Backbone
 
-FORGE MCP extended with game development feature integration providing centralized coordination for all 20 agents via 40+ tools across 12 categories:
+The sketch describes a FORGE MCP that would coordinate all 20 planned roles, with 40+ tools across 12 categories. That MCP is not built here:
 
 ### Game Development Enhanced Tool Categories
 
@@ -1367,13 +1371,15 @@ FORGE MCP extended with game development feature integration providing centraliz
 
 # Part 9: Infrastructure & Operations
 
-## Current Infrastructure: Enhanced for Game Development
+## Planned infrastructure
+
+These figures are design notes. No shared infrastructure and no servers are in this repository. No share of infrastructure is measured.
 
 | Spec | Value | Game Development Enhancement |
 |------|-------|------------------------------|
 | CPU | Intel N150 (4 cores, Alder Lake-N) | Game health monitoring, sequential agent activation for game development |
 | RAM | 16GB (11GB available) | Enhanced memory profiling for 20 game development agents |
-| Running | OpenClaw, Game Development Tools, Docker (Game Services, OTBR, Graphiti), Tailscale | + Qdrant, InfluxDB, Enhanced FalkorDB, Game Telemetry |
+| Planned runtime | OpenClaw, game-development tools, Docker, Tailscale | Qdrant, InfluxDB, FalkorDB, game telemetry |
 | Storage | Enhanced with game knowledge base, game audit logs | Game development vectors, audit trails, game performance metrics |
 
 ### Sequential Phase Activation for Game Development (20 Agents)
@@ -1391,11 +1397,11 @@ FORGE MCP extended with game development feature integration providing centraliz
 
 ## Future: Mac Studio (Game Development Ready)
 
-Full concurrent execution of all 20 game development agents with complete game development feature set. All game infrastructure components running simultaneously with game development optimization.
+A later target in the sketch: concurrent use of all 20 planned roles, with the game-development features above. Nothing in that target runs here.
 
 ## Game Development Server (Enhanced)
 
-**Server:** Hetzner CPX31 (8GB RAM) → **Upgrade to CPX41 for full game development features**
+**Noted host size:** Hetzner CPX31 (8GB RAM), with CPX41 noted if the planned feature set needs more RAM. No server is provisioned in this repository.
 
 ### Game Development Infrastructure Requirements
 
@@ -1712,7 +1718,7 @@ game_devils_advocate_process:
 
 **Integration:** F12-OBSERVER enhanced as central game health orchestrator  
 **Technology Stack:** Grafana + InfluxDB + Custom React components + WebSocket streaming + Game-specific metrics  
-**Data Sources:** All 20 agents + game infrastructure services + game development feature systems + game telemetry
+**Data Sources (planned):** All 20 planned roles, plus game infrastructure services, game-development feature systems, and game telemetry. None of these sources exist in this repository.
 
 ### Multi-Dimensional Game Health Monitoring
 
@@ -1861,7 +1867,7 @@ namespace FORGE::Platform {
         virtual void HandlePlatformEvents() = 0;
     };
     
-    // Steam implementation (F16-PORTING implemented)
+    // Steam implementation (planned F16-PORTING responsibility)
     class SteamPlatformAPI : public IPlatformAPI {
         bool Initialize() override {
             return SteamAPI_Init();
@@ -2901,21 +2907,21 @@ communication_monitoring:
 
 ## Conclusion
 
-FORGE represents the next evolution of AI-assisted game development — a complete multi-agent AI game development studio capable of creating professional-quality games across all major platforms. By adapting the proven Hive architecture for game development, FORGE provides:
+FORGE is an early architecture sketch of a multi-agent game-development studio. Hive is a related idea, not a proven framework in this repository. The sketch describes:
 
-- **Complete game development expertise** across all disciplines from design to live operations
-- **Multi-platform excellence** with dedicated platform optimization and certification management  
-- **Live service capabilities** for modern game development requirements
-- **Quality assurance systems** that ensure professional-grade output
-- **Continuous improvement mechanisms** that make the team smarter over time
+- **Planned role coverage** from design toward live operations
+- **Noted multi-platform work** for optimization and certification
+- **Noted live-service work** after launch
+- **Noted quality checks** in the planned roster
+- **Noted improvement loops** in the planned roster
 
-The 20-agent team covers every aspect of professional game development while maintaining the collaborative intelligence and quality standards that make AI agent teams superior to traditional development approaches.
+The 20 rows are planned roles in this sketch, not a team that exists.
 
 **FORGE — Where AI agents forge games that players love.**
 
 ---
 
-**Document Classification:** Definitive Architecture  
+**Document Classification:** Draft architecture sketch  
 **Last Updated:** 2026-02-14  
 **Next Review:** 2026-03-01  
 **Owner:** FORGE Development Team
