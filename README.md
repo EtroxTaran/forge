@@ -2,7 +2,9 @@
 
 > Where AI agents hammer out games.
 
-FORGE is a multi-agent AI game development studio, forked from [Hive](https://github.com/EtroxTaran/hive). While Hive builds web applications with 17 AI agents, FORGE adapts the same proven orchestration framework for game development with 20 specialized agents.
+Früher Entwurf, Februar 2026 / Early draft, February 2026: architecture sketch only, no implementation. Kept as the starting point of a series of iterations.
+
+FORGE is a multi-agent AI game development studio, forked from Hive. While Hive builds web applications with 17 AI agents, FORGE adapts the same proven orchestration framework for game development with 20 specialized agents. Public clean-room: [hive-showcase-public](https://github.com/EtroxTaran/hive-showcase-public).
 
 ## What is FORGE?
 
