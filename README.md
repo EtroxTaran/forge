@@ -4,7 +4,7 @@
 
 Früher Entwurf, Februar 2026 / Early draft, February 2026: architecture sketch only, no implementation. Kept as the starting point of a series of iterations.
 
-FORGE is an architecture sketch of a multi-agent game-development studio, related to Hive. Orchestration, agents, and shared infrastructure are planned and not implemented anywhere. Public clean-room: [hive-showcase-public](https://github.com/EtroxTaran/hive-showcase-public).
+FORGE is an architecture sketch of a multi-agent game-development studio, related to Hive. Orchestration, agents, and shared infrastructure are planned and not implemented anywhere. Public showcase: [hive-showcase-public](https://github.com/EtroxTaran/hive-showcase-public).
 
 ## What is FORGE?
 
