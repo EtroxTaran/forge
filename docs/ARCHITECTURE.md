@@ -103,18 +103,18 @@ Game development is fundamentally more complex than traditional software:
 ### Gaming Industry Context
 
 **Traditional Game Development Challenges (industry estimates, not results from this draft):**
-- **Art Pipeline Bottleneck:** 70% of game development time spent on asset creation
+- **Art Pipeline Bottleneck:** Asset creation takes much of game development time
 - **Platform Fragmentation:** Each platform requires specialized knowledge and optimization
 - **Crunch Culture:** Industry notorious for unsustainable working conditions
-- **High Failure Rate:** 90% of indie games fail commercially
+- **High Failure Rate:** Many indie games fail commercially
 - **Technical Debt:** Game code becomes unmaintainable due to performance pressure
 
 **FORGE Solutions:**
 - **AI-Assisted Asset Creation:** Procedural generation, AI texture synthesis, automated LOD creation
 - **Platform Automation:** Automated testing and optimization across all target platforms  
 - **Sustainable Development:** Planned roles are described as working without crunch. None of them run here.
-- **Risk Mitigation:** Rapid prototyping and playtesting reduces project failure risk
-- **Maintainable Systems:** Architecture-first approach prevents technical debt accumulation
+- **Risk Mitigation:** Rapid prototyping and playtesting would be used to look for failure risk. No reduction is measured here.
+- **Maintainable Systems:** An architecture-first approach would be the planned way to limit technical debt. No effect is measured here.
 
 ## Competitive Analysis
 
@@ -280,24 +280,24 @@ Each card is a planned role. The verbs below describe what that role would do. N
 
 ### F1-COMMAND — Producer / Project Director
 **Primary Role:** Project leadership, milestone planning, resource coordination, team communication. Game development project management with understanding of game project pipelines, platform certification timelines, and live service operational requirements.  
-**Game Development Specialization:** Familiar with game development stages (concept, alpha, beta, gold master, live service). Coordinates with platform certification processes. Manages game development budgets including platform licensing, middleware costs, marketing spend.  
+**Game Development Specialization:** Familiar with game development stages (concept, alpha, beta, gold master, live service). Would coordinate with platform certification processes. Would manage game development budgets including platform licensing, middleware costs, and marketing spend.  
 **Anti-scope:** Does NOT make design decisions (F2), technical architecture decisions (F3), or ship game code.  
-**Review chain:** Reviewed by F12-OBSERVER | Reviews F2-PRODUCT milestones, F12-OBSERVER team reports  
-**Gaming Integration:** Coordinates with consensus engine for major game design decisions, receives chaos engineering reports from F14 about server stability, manages devil's advocate challenges from F15 for project scope decisions.
+**Review chain:** Reviewed by F12-OBSERVER | Would review F2-PRODUCT milestones and F12-OBSERVER team reports  
+**Gaming Integration:** Would coordinate major design decisions, would receive chaos reports from F14, and would handle scope challenges from F15. No consensus engine exists.
 
 ### F2-PRODUCT — Game Designer  
 **Primary Role:** Game design leadership, core gameplay systems design, player progression design, game economy design. Creates and maintains Game Design Document (GDD). Defines player experience goals and success metrics.  
 **Game Development Specialization:** Deep expertise in game design patterns (progression systems, engagement loops, difficulty curves, monetization strategies). Understands player psychology, game balance theory, and live service design patterns. Familiar with game analytics and telemetry interpretation.  
 **Anti-scope:** Does NOT implement gameplay code (F4), create level layouts (F20), or balance specific game values (F19).  
-**Review chain:** Reviewed by F1-COMMAND | Reviews F10-DOCS (GDD accuracy), F18-NARRATIVE (narrative alignment), F19-BALANCE (design intent validation)  
-**Gaming Integration:** Leverages shared knowledge base for game design patterns and competitive analysis, participates in consensus voting for core game design decisions, provides design context for devil's advocate challenges.
+**Review chain:** Reviewed by F1-COMMAND | Would review F10-DOCS, F18-NARRATIVE, and F19-BALANCE  
+**Gaming Integration:** Would use a shared knowledge base for design patterns, would vote on core design decisions, and would give context for design challenges. No knowledge base exists.
 
 ### F3-ARCHITECT — Technical Director  
 **Primary Role:** Game technical architecture, engine architecture decisions, performance architecture, memory management architecture, networking architecture for multiplayer games. Defines technical constraints and performance budgets for all systems.  
 **Game Development Specialization:** Expert in game engine architecture (ECS, component systems, scene graphs), real-time performance optimization, memory allocation strategies, platform-specific technical requirements, graphics programming architecture, physics simulation architecture.  
 **Anti-scope:** Does NOT implement engine systems (F5), write gameplay code (F4), or handle build pipeline implementation (F6).  
-**Review chain:** Reviewed by F8-SECURITY | Reviews F4, F5, F6, F16 (architectural compliance)  
-**Gaming Integration:** Participates in consensus engine voting for technical architecture decisions, responds to devil's advocate challenges with detailed technical justifications, leverages git history analyzer for technical architecture decision tracking.
+**Review chain:** Reviewed by F8-SECURITY | Would review F4, F5, F6, and F16 for architectural compliance  
+**Gaming Integration:** Would vote on architecture decisions, would answer design challenges, and would use a git-history view to track those decisions. No such view exists.
 
 ### F4-GAMEPLAY — Gameplay Programmer  
 **Primary Role:** Gameplay system implementation in C++ and Blueprints, player character controllers, game AI behavior implementation, UI system implementation (UMG/Slate), input system implementation, player progression system implementation.  
@@ -339,14 +339,14 @@ Each card is a planned role. The verbs below describe what that role would do. N
 **Game Development Specialization:** Expert in game server architectures, dedicated server implementation, matchmaking algorithms, game analytics implementation, live service infrastructure, CDN optimization for game assets, server performance monitoring.  
 **Anti-scope:** Does NOT implement core gameplay code, make game balance decisions, or design game architecture.  
 **Review chain:** Reviewed by F8-SECURITY | Integration sign-off: F11-REVIEW  
-**Gaming Integration:** Integrates deployment metrics into health dashboard, coordinates with chaos engineering for infrastructure testing, monitors system health through advanced game-specific observability.
+**Gaming Integration:** Would feed deployment metrics into a health view, would coordinate infrastructure tests, and would watch system health. No dashboard exists.
 
 ### F10-DOCS — Technical Writer / Documentation  
 **Primary Role:** Game Design Document maintenance, technical documentation for game systems, API documentation for game modules, player-facing documentation, platform certification documentation, code documentation standards enforcement.  
 **Game Development Specialization:** Expert in game design documentation standards, technical writing for game development, platform certification documentation requirements, player onboarding documentation, modding documentation if applicable.  
 **Anti-scope:** Does NOT write game code, make architectural decisions, or create game content.  
 **Review chain:** Reviewed by F2-PRODUCT (accuracy against game design intent)  
-**Gaming Integration:** Documentation stored in shared knowledge base with semantic search, participates in knowledge transfer protocols, leverages process transparency for accurate decision documentation.
+**Gaming Integration:** Documentation would be stored in a shared knowledge base. The role would take part in knowledge transfer and would use process notes for decision documentation. No knowledge base exists.
 
 ### F11-REVIEW — Code Review Lead  
 **Primary Role:** Code quality assurance specifically for game development, performance-critical code review, memory management validation, real-time system code review, cross-platform code review, integration testing coordination.  
@@ -367,12 +367,12 @@ Each card is a planned role. The verbs below describe what that role would do. N
 **Game Development Specialization:** Expert in game development CI/CD patterns, platform-specific build automation, automated game testing, release automation for multiple platforms, build optimization for game projects, automated asset validation.  
 **Anti-scope:** Does NOT write game logic code, manage game infrastructure directly, or set security policies.  
 **Review chain:** Reviewed by F8-SECURITY + F6-PIPELINE | Integration sign-off: F11-REVIEW  
-**Gaming Integration:** Automation workflows tested through chaos engineering scenarios, integrates with health dashboard for build pipeline monitoring, participates in process transparency for automation decision tracking.
+**Gaming Integration:** Automation workflows would be tested in chaos scenarios. The role would use a health view for the build pipeline and would log automation decisions. No dashboard exists.
 
 ### F14-CHAOS — Chaos Engineering (Game Servers)  
 **Primary Role:** Game system resilience testing through controlled failure injection specifically designed for game development challenges. Tests game server stability, network interruption handling, high player load scenarios, memory pressure situations, platform-specific failure modes.  
 **Game Development Specialization:** Expert in game-specific failure modes (network lag spikes, memory pressure from asset loading, GPU throttling, physics system overload, AI system performance degradation, multiplayer desynchronization scenarios).  
-**Integration:** Game development workflow orchestration, game performance monitoring, SWIM Protocol for game server failure detection  
+**Integration:** Workflow orchestration, performance monitoring, and a failure-detection protocol would be planned. None of them run here.  
 **Safety:** A later test would stay on a staging copy and would not touch a live game server. This draft has no servers.  
 **Anti-scope:** Would not touch a live game, would not ship game code, and would not change a live system configuration.  
 **Review chain:** Reviewed by F8-SECURITY + F9-LIVEOPS | All chaos experiments require pre-approval  
@@ -381,7 +381,7 @@ Each card is a planned role. The verbs below describe what that role would do. N
 ### F15-ADVOCATE — Devil's Advocate (Design Decisions)  
 **Primary Role:** Strategic game design criticism and alternative generation. Challenges major game design decisions before implementation with concrete alternatives. Questions fundamental game design assumptions to strengthen final decisions.  
 **Game Development Specialization:** Expert in game design patterns, understanding of player psychology, game market analysis, monetization model analysis, platform-specific design considerations, competitive game analysis.  
-**Integration:** Confidence-weighted challenge system integrated with Game Design Document (GDD) process. Mandatory integration with consensus engine for Critical game design decisions.  
+**Integration:** A challenge step would sit in the GDD process and would be required before critical design decisions. No consensus engine exists.  
 **Anti-scope:** Does NOT make final design decisions or implement solutions. Does NOT handle code quality (F11's domain) or technical architecture (F3's domain).  
 **Review chain:** Reviewed by F3-ARCHITECT | Challenges reviewed by F1-COMMAND for business alignment  
 **Key Capabilities:** Game design challenge system, alternative game design generation, steel-man argument construction, player experience impact analysis, competitive analysis integration.
@@ -389,7 +389,7 @@ Each card is a planned role. The verbs below describe what that role would do. N
 ### F16-PORTING — Platform & Porting Specialist  
 **Primary Role:** Multi-platform optimization and porting expertise. Handles platform-specific optimizations for PC, PlayStation, Xbox, Nintendo Switch, and mobile platforms. Platform certification process management and compliance validation.  
 **Game Development Specialization:** Expert in platform-specific development requirements, console development kits, mobile optimization, platform certification processes, controller input systems, platform-specific performance requirements, store submission processes.  
-**Integration:** Platform-specific knowledge base integration, process transparency for porting decisions, consensus engine participation for platform strategy decisions.  
+**Integration:** A platform knowledge base, decision notes, and consensus votes would be planned. None of them exist.  
 **Anti-scope:** Does NOT write core game logic or handle general system architecture decisions.  
 **Review chain:** Reviewed by F3-ARCHITECT | Platform deliverables reviewed by F1-COMMAND  
 **Key Capabilities:** Platform optimization analysis, certification requirement compliance, platform-specific feature implementation, performance profiling per platform, store submission preparation.
@@ -405,25 +405,25 @@ Each card is a planned role. The verbs below describe what that role would do. N
 ### F18-NARRATIVE — Narrative Designer  
 **Primary Role:** Game narrative design, dialogue system design, character development, quest design, branching narrative structures, localization planning, narrative integration with gameplay systems.  
 **Game Development Specialization:** Expert in interactive storytelling, dialogue system implementation patterns, narrative branching algorithms, character development arcs, quest design patterns, narrative pacing in interactive media, localization for games.  
-**Integration:** Shared knowledge base for narrative patterns and character archetypes, consensus engine participation for major narrative decisions, knowledge transfer protocols for narrative techniques.  
+**Integration:** A shared knowledge base, consensus votes, and knowledge transfer would be planned for narrative work. None of them exist.  
 **Anti-scope:** Does NOT implement dialogue systems technically, write game engine code, or make technical architecture decisions.  
-**Review chain:** Reviewed by F2-PRODUCT | Reviews F10-DOCS (narrative documentation accuracy)  
+**Review chain:** Reviewed by F2-PRODUCT | Would review F10-DOCS for narrative accuracy  
 **Key Capabilities:** Interactive narrative design, character development systems, dialogue tree design, quest generation algorithms, localization strategy, narrative-gameplay integration planning.
 
 ### F19-BALANCE — Game Balance Designer  
 **Primary Role:** Game economy design, progression system balancing, difficulty curve optimization, multiplayer balance analysis, live service balancing, monetization balance, player engagement optimization through game balance.  
 **Game Development Specialization:** Expert in game balance mathematics, statistical analysis of player behavior, economic modeling for games, progression curve mathematics, multiplayer balancing algorithms, A/B testing for game balance, telemetry analysis for balance decisions.  
-**Integration:** Live telemetry analysis, player behavior analytics, automated balance testing, consensus engine participation for major balance changes.  
+**Integration:** Telemetry analysis, behavior notes, balance tests, and consensus votes would be planned. None of them exist.  
 **Anti-scope:** Does NOT implement balance systems technically, write game code, or make core game design decisions.  
-**Review chain:** Reviewed by F2-PRODUCT | Coordinates with F7-QA for balance testing validation  
+**Review chain:** Reviewed by F2-PRODUCT | Would coordinate with F7-QA for balance-test checks  
 **Key Capabilities:** Mathematical game balance analysis, progression system optimization, economic modeling, multiplayer balance algorithms, live balance monitoring, player behavior analysis.
 
 ### F20-LEVELDESIGN — Level Designer  
 **Primary Role:** Level layout design, environment scripting, lighting design, pacing analysis for levels, world building coordination, level optimization for performance, procedural level generation where applicable.  
 **Game Development Specialization:** Expert in level design principles, environment storytelling, pacing analysis, lighting techniques, level optimization, procedural generation algorithms, world building consistency, player flow through levels.  
-**Integration:** Shared knowledge base for level design patterns, knowledge transfer protocols for level design techniques, procedural generation integration where applicable.  
+**Integration:** A shared knowledge base and procedural generation would be planned for level design. None of them exist.  
 **Anti-scope:** Does NOT create 3D art assets, implement core gameplay mechanics, or make technical architecture decisions.  
-**Review chain:** Reviewed by F2-PRODUCT | Coordinates with F18-NARRATIVE for environmental storytelling  
+**Review chain:** Reviewed by F2-PRODUCT | Would coordinate with F18-NARRATIVE for environmental storytelling  
 **Key Capabilities:** Level layout optimization, environment design, level scripting, lighting design, procedural level generation, performance optimization for levels, player flow analysis.
 
 ## Enhanced Game Development Handoff Protocols
@@ -467,8 +467,8 @@ steps:
   2. F5_implements_stubs: "Mock implementations with correct interfaces for immediate integration + Game Health Dashboard monitoring"
   3. F4_develops_against_interfaces: "Gameplay code works immediately with proper interfaces + Sentiment tracking"
   4. F5_implements_real_systems: "Replace mock implementations incrementally + Process transparency logging"
-  5. integration_test: "F7-QA validates end-to-end + Chaos testing in game development staging"
-  6. deployment: "F9-LIVEOPS deploys + Game Health Dashboard validation"
+  5. integration_test: "F7-QA would check the path end to end. Chaos testing would stay on a staging copy."
+  6. deployment: "F9-LIVEOPS would deploy. A health view would be planned. None exists."
 ```
 
 ---
@@ -552,14 +552,14 @@ namespace FORGE {
     
     class TransformComponent : public IComponent {
         Vector3 Position, Rotation, Scale;
-        // F19-BALANCE can analyze spatial balance
-        // F20-LEVELDESIGN can optimize placement
+        // F19-BALANCE would analyze spatial balance
+        // F20-LEVELDESIGN would adjust placement
     };
     
     class GameplayComponent : public IComponent {
         GameplayProperties Properties;
-        // F4-GAMEPLAY implements behavior
-        // F7-QA validates functionality
+        // F4-GAMEPLAY would implement behavior
+        // F7-QA would check functionality
     };
 }
 ```
@@ -718,7 +718,7 @@ interface GameEvent<TType extends string = string, TPayload = unknown> {
 
 ## Game Performance Architecture
 
-Game performance is critical for player experience. FORGE implements comprehensive performance monitoring and optimization:
+Frame time would matter for a later game. This sketch does not implement monitoring:
 
 ### Performance Budget Enforcement
 
@@ -837,7 +837,7 @@ game_expert_gates_implementation:
   
   structured_game_review_process:
     gameplay_changes:
-      process: "F4-GAMEPLAY implements → F2-PRODUCT + F19-BALANCE review"
+      process: "F4-GAMEPLAY would implement, then F2-PRODUCT and F19-BALANCE would review"
       reviewers: "F2-PRODUCT (design compliance), F19-BALANCE (balance impact)"
       timeline: "8 hours for gameplay review"
       
@@ -845,7 +845,7 @@ game_expert_gates_implementation:
       process: "Structured review court system for performance-critical code"
       roles:
         prosecutor: "F8-SECURITY (finds performance/security issues)"
-        defense: "F5-ENGINE (explains technical decisions)"  
+        defense: "F5-ENGINE (would explain technical decisions)"  
         judge: "F11-REVIEW (makes final code quality decision)"
       timeline: "24 hours for complex engine changes"
       appeal: "Consensus engine for disputed engine architecture decisions"
@@ -993,15 +993,15 @@ AI Agents satisfying ALL THREE of [A] process player input + [B] affect game bal
 game_hitl_integration:
   
   game_risk_assessment_enhancement:
-    player_impact_requirement: "Consensus engine for decisions affecting player experience reduces player complaint risk"
-    design_challenge_validation: "Design advocate challenges game design decisions before HITL queue"
-    game_knowledge_context: "Game knowledge base provides historical context for similar game decisions"
+    player_impact_requirement: "A consensus step would be planned for player-facing decisions. No complaint reduction is measured here."
+    design_challenge_validation: "F15-ADVOCATE would challenge design decisions before a human queue"
+    game_knowledge_context: "A knowledge base would be planned to hold context for similar decisions. None exists."
     game_transparency_audit: "Complete decision rationale and approval audit trail for platform certification"
     
   game_delegate_system_enhancement:
-    player_sentiment_routing: "Player sentiment monitoring prevents delegate fatigue during crunch periods"
-    game_performance_correlation: "Game health monitoring tracks delegate decision quality impact on player metrics"
-    game_knowledge_decisions: "Game knowledge base provides delegates with relevant game design precedents"
+    player_sentiment_routing: "Sentiment notes would be planned so a human queue is not overloaded. No effect is measured here."
+    game_performance_correlation: "A health view would be planned to relate decisions to player metrics. No view exists."
+    game_knowledge_decisions: "A knowledge base would be planned to hold design precedents. None exists."
     
   game_approval_workflow_optimization:
     platform_predictive_escalation: "Machine learning predicts which platform decisions will require certification review"
@@ -1072,7 +1072,7 @@ game_behavioral_anomaly_detection:
     
   game_balance_validation_anomalies:
     detection: "Agent consistently makes balance changes that hurt player satisfaction metrics"
-    analysis: "Game balance consensus engine tracks decision patterns and player impact"
+    analysis: "A balance consensus step would be planned to record decision patterns. None exists."
     response: "F15-ADVOCATE reviews agent's game balance reasoning for systemic issues"
     
   game_knowledge_access_pattern_analysis:
@@ -1133,8 +1133,8 @@ game_incident_response:
 
 - **Per channel:** 5 messages / 5 seconds → separate channels per game development department
 - **Design estimate:** 20 planned roles × ~6 updates/min = 120/min vs a noted capacity of 600/min across 8 channels
-- **Edit over post:** Game status panels use message editing for live updates + game status broadcasting optimization
-- **Game intelligent filtering:** Game status broadcasting prevents information overload through game-specific relevance scoring
+- **Edit over post:** Status panels would edit a message instead of posting a new one. No panel exists.
+- **Game intelligent filtering:** Status broadcasting would be intended to limit overload. No effect is measured here.
 
 ## Planned role-to-role handoff
 
@@ -1527,7 +1527,7 @@ game_chaos_engineering_workflow:
       
   post_execution_game_analysis:
     game_learning_integration:
-      - game_knowledge_storage: "Game chaos results stored in game knowledge base for future reference"
+      - game_knowledge_storage: "Chaos results would be stored in a knowledge base. No knowledge base exists."
       - game_decision_audit: "Complete decision trail for why scenario was run and game results"
       - game_knowledge_transfer: "Game lessons learned shared across all relevant agents"
       
@@ -1590,7 +1590,7 @@ game_devils_advocate_process:
       
     gdd_enhancement:
       - alternatives_considered: "GDD 'Alternatives Considered' section populated by game challenge"
-      - risk_assessment: "Game challenge identifies risks not apparent to original game decision maker"
+      - risk_assessment: "A challenge step would be planned to surface risks the first proposal missed"
       - long_term_implications: "Advocate focuses on 6-12 month game impact analysis"
 ```
 
@@ -1638,14 +1638,14 @@ game_health_dashboard_architecture:
   predictive_game_health_analytics:
     early_warning_game_systems:
       - game_performance_degradation: "ML models predict game agent performance issues 24-48h early"
-      - game_coordination_breakdown: "Pattern recognition identifies emerging game team coordination issues"
+      - game_coordination_breakdown: "A later design might look for coordination problems. Nothing identifies them here."
       - game_resource_exhaustion: "Predictive modeling for compute, memory, and API quota limits"
       - game_sentiment_crisis: "Game sentiment trends predict team morale issues before they impact game work"
       
     game_optimization_recommendations:
       - game_workload_rebalancing: "Game dynamic spawning recommendations for overloaded game agents"
       - game_skill_development: "Game knowledge transfer suggestions based on game performance gaps"
-      - game_process_improvements: "Game decision analysis identifies inefficient game process patterns"
+      - game_process_improvements: "Decision notes would be reviewed for clumsy process patterns. No analysis runs here."
       - game_resource_optimization: "Cost per game feature optimization through usage pattern analysis"
       
   game_infrastructure_health:
@@ -1695,7 +1695,7 @@ game_agent_performance_tracking:
       - intervention: "F12 personalized game coaching + game knowledge transfer suggestions"
       
     game_skill_development_recommendations:
-      - trigger: "Game knowledge base identifies game learning opportunities"
+      - trigger: "A knowledge base would be planned to suggest learning topics. None exists."
       - process: "Game knowledge transfer protocol activation"
       - tracking: "Game self-evaluation validation of game skill acquisition"
       
@@ -1714,7 +1714,7 @@ game_system_performance_analytics:
   game_coordination_intelligence:
     game_handoff_optimization: "Handoff time is not measured in this draft"
     game_parallel_work_maximization: "Throughput is not measured in this draft"
-    game_communication_efficiency: "Game intelligent filtering prevents information overload"
+    game_communication_efficiency: "Filtering would be intended to limit overload. No effect is measured here."
     
   game_quality_intelligence:
     predictive_game_quality_analysis: "No prevention rate is measured in this draft"
@@ -1723,8 +1723,8 @@ game_system_performance_analytics:
     
   game_learning_intelligence:
     game_knowledge_utilization_tracking: "No speed change is measured in this draft"
-    cross_domain_game_learning_impact: "Game transfer protocols improve team capability breadth"
-    institutional_game_memory_effectiveness: "Game history analysis reduces repeated game mistakes"
+    cross_domain_game_learning_impact: "Transfer notes would be planned. No improvement is measured here."
+    institutional_game_memory_effectiveness: "History notes would be planned. No reduction is measured here."
 ```
 
 ---
@@ -1737,11 +1737,9 @@ A later game would be planned for more than one platform. F16-PORTING would be t
 
 ### Primary Target Platforms
 
-Market-share figures in this table are industry estimates, not results from this draft.
-
 | Platform | Priority | Market Share | Key Requirements | F16-PORTING Responsibilities |
 |----------|:--------:|:------------:|------------------|------------------------------|
-| **PC (Steam)** | P0 | 50%+ indie games | Steam SDK, DirectX/Vulkan, Windows optimization | Steam features, PC optimization |
+| **PC (Steam)** | P0 | Large indie PC store | Steam SDK, DirectX/Vulkan, Windows optimization | Steam features, PC optimization |
 | **PlayStation 5** | P1 | Console market leader | Sony SDK, PlayStation Network, certification | Sony cert process, PS5 optimization |
 | **Xbox Series X/S** | P1 | Major console platform | Microsoft GDK, Xbox Live, Smart Delivery | Microsoft cert, Xbox features |
 | **Nintendo Switch** | P1 | Portable gaming leader | Nintendo SDK, docked/handheld optimization | Nintendo lot check, mobile optimization |
@@ -1794,7 +1792,7 @@ namespace FORGE::Platform {
 
 ### Platform Certification Process Management
 
-F16-PORTING agent manages the complex certification processes required for console and mobile platforms:
+F16-PORTING would manage certification steps for console and mobile. No certification run exists:
 
 ```yaml
 platform_certification_workflow:
@@ -1841,11 +1839,11 @@ Store revenue shares below are industry estimates, not results from this draft:
 
 ## Game Marketing & Community Integration
 
-While FORGE focuses on development, several agents contribute to marketing and community management:
+A later iteration might have planned roles contribute to marketing. None of that runs:
 
 ### F10-DOCS — Community Documentation
 - **Player-facing documentation:** Game manuals, strategy guides, FAQ
-- **Community wiki coordination:** Steam community guides, Reddit posts
+- **Community wiki coordination:** Steam community guides and Reddit guides
 - **Localization documentation:** Multi-language game documentation
 - **Modding documentation:** If game supports modding
 
@@ -1867,19 +1865,19 @@ marketing_content_pipeline:
   trailer_generation:
     gameplay_footage:
       - automated_capture: "F7-QA automated gameplay recording for trailers"
-      - scene_selection: "F20-LEVELDESIGN identifies most visually appealing areas"
-      - narrative_moments: "F18-NARRATIVE selects key story moments"
+      - scene_selection: "F20-LEVELDESIGN would pick visually useful areas"
+      - narrative_moments: "F18-NARRATIVE would select key story moments"
       
     technical_showcase:
-      - performance_metrics: "F5-ENGINE highlights technical achievements"
-      - platform_features: "F16-PORTING showcases platform-specific features"
-      - innovation_highlights: "F3-ARCHITECT explains technical innovations"
+      - performance_metrics: "F5-ENGINE would note technical points"
+      - platform_features: "F16-PORTING would note platform-specific features"
+      - innovation_highlights: "F3-ARCHITECT would explain technical choices"
       
   community_content:
     developer_diaries:
-      - design_insights: "F2-PRODUCT explains design decisions"
-      - technical_deep_dives: "F5-ENGINE technical blog posts"
-      - balance_philosophy: "F19-BALANCE explains balance decisions"
+      - design_insights: "F2-PRODUCT would explain design decisions"
+      - technical_deep_dives: "F5-ENGINE would write technical notes"
+      - balance_philosophy: "F19-BALANCE would explain balance decisions"
       
     community_engagement:
       - reddit_ama: "Automated Q&A responses from relevant agents"
@@ -1975,12 +1973,12 @@ post_launch_content:
       - premium_currencies: "In-game currency for optional purchases"
       
   content_development_cycle:
-    planning_phase: "F2-PRODUCT and F1-COMMAND plan content roadmap"
-    development_phase: "Relevant agents develop content based on type"
-    testing_phase: "F7-QA validates new content quality and balance"
-    certification_phase: "F16-PORTING handles platform certification for updates"
-    deployment_phase: "F9-LIVEOPS manages live deployment and rollout"
-    monitoring_phase: "F12-OBSERVER tracks content performance and player response"
+    planning_phase: "F2-PRODUCT and F1-COMMAND would plan a content roadmap"
+    development_phase: "Relevant planned roles would develop content"
+    testing_phase: "F7-QA would check new content"
+    certification_phase: "F16-PORTING would handle certification steps for updates"
+    deployment_phase: "F9-LIVEOPS would manage a rollout. No live service exists."
+    monitoring_phase: "F12-OBSERVER would watch content response. No monitoring runs."
 ```
 
 ---
@@ -2120,23 +2118,23 @@ Discord would be a shared workspace for people and planned roles, not only agent
 ### Discord Integration Features
 - **Threads für spezifische Features/Levels** — Organized discussion per feature
 - **Voice Channels für Playtest Sessions** — Screen sharing during group testing
-- **Automated Agent Posting** — Agents post daily summaries, progress updates
+- **Automated Agent Posting** — Planned roles would post daily summaries. Nothing posts today.
 - **Reaction-based Voting** — Quick polls for minor decisions
 - **@mentions für dringende Sachen** — Immediate attention for blockers
 
 ## Playtest-Driven Development
 
-Der zentrale Workflow von FORGE basiert auf kontinuierlichem Playtesting:
+A later workflow would center on playtesting. Nothing here runs:
 
 ### Core Playtest Workflow
 ```yaml
 playtest_cycle:
-  build: "F6-PIPELINE creates testable build"
-  deploy: "F9-LIVEOPS deploys to staging environment"
+  build: "F6-PIPELINE would create a testable build"
+  deploy: "F9-LIVEOPS would deploy to a staging copy"
   playtest_session: "Organized human playtesting with structured feedback"
-  feedback_analysis: "Agents (F7, F19) analyze feedback and categorize issues"
-  prioritize: "Team (humans + F1) prioritizes based on impact and effort"
-  implement: "Relevant agents implement fixes and improvements"
+  feedback_analysis: "F7 and F19 would sort feedback"
+  prioritize: "People and F1 would order work by impact and effort"
+  implement: "The relevant planned roles would make the fixes"
   next_build: "Cycle repeats with improved version"
 ```
 
@@ -2211,7 +2209,7 @@ feedback_processing:
   team_prioritization: "Human team + F1-COMMAND prioritizes based on impact/effort"
   assignment: "Specific agents assigned to implement solutions"
   implementation: "Agents implement solutions with peer review"
-  validation: "F7-QA validates fixes in next playtest"
+  validation: "F7-QA would check fixes in a later playtest"
 ```
 
 ### Build Cadence
@@ -2276,11 +2274,11 @@ deadlock_resolution:
   technical_conflicts:
     authority: "Technical Director (F3) + majority of technical agents"
     escalation: "Producer arbitration if technical team split"
-    testing: "F14-CHAOS stress tests proposed solutions"
+    testing: "F14-CHAOS would stress-test a proposed solution"
     
   scope_conflicts:
     authority: "Producer decides based on timeline/budget"
-    input: "F1-COMMAND provides milestone impact analysis"
+    input: "F1-COMMAND would provide a milestone-impact note"
     communication: "F10-DOCS communicates scope changes to team"
 ```
 
@@ -2373,12 +2371,12 @@ playtest_gates:
 ```yaml
 living_gdd:
   evolution: "GDD evolves with the game, not static planning document"
-  ownership: "F2-PRODUCT maintains, all agents contribute"
+  ownership: "F2-PRODUCT would keep the GDD. Planned roles would contribute."
   versioning: "Git-tracked with clear change history"
   sections:
     core_vision: "Rarely changes - fundamental game concept"
     systems_design: "Evolves during implementation"
-    content_specifications: "Continuously updated as content develops"
+    content_specifications: "Would be updated as content is added"
     platform_requirements: "Updated based on platform feedback"
     
   update_triggers:
@@ -2405,7 +2403,7 @@ retrospective_schedule:
   post_mortem:
     trigger: "After project completion or major pivots"
     participants: "Entire team including all agents"
-    documentation: "F10-DOCS creates comprehensive post-mortem document"
+    documentation: "F10-DOCS would write a post-mortem"
     sharing: "Shared knowledge base for future projects"
 ```
 
@@ -2517,9 +2515,9 @@ style_guide:
     
   maintenance:
     owner: "Creative Director"
-    contributors: "F18-NARRATIVE (audio), F20-LEVELDESIGN (visual)"
+    contributors: "F5-ENGINE (audio integration), F20-LEVELDESIGN (visual)"
     updates: "Version controlled, team approved changes only"
-    enforcement: "Agents validate implementation against style guide"
+    enforcement: "Planned roles would check work against the style guide"
 ```
 
 ### Vision Consistency Enforcement
@@ -2616,7 +2614,7 @@ role_onboarding:
 ```yaml
 knowledge_transfer:
   historical_context:
-    decision_history: "F17-TRANSPARENCY provides decision audit trail"
+    decision_history: "F17-TRANSPARENCY would keep a decision note. No log exists."
     previous_iterations: "Git history of major design changes"
     lessons_learned: "Previous retrospective findings and improvements"
     
@@ -2746,13 +2744,13 @@ sync_sessions:
 agent_communication_support:
   discussion_summaries:
     trigger: "When team member was offline during important discussions"
-    agent: "F10-DOCS provides structured summary"
+    agent: "F10-DOCS would write a structured summary"
     content: "Key decisions, action items, context for missed discussions"
     
   context_bridging:
     cross_timezone: "Agents help bridge conversations across time zones"
     technical_translation: "Agents translate between technical and creative language"
-    decision_history: "Agents provide context about why previous decisions were made"
+    decision_history: "Planned roles would explain why an earlier decision was made"
     
   notification_intelligence:
     urgent_mentions: "@mentions for immediate blockers or critical decisions"
@@ -2774,8 +2772,8 @@ communication_protocols:
     decision_method: "Consensus or escalation to authority figure"
     
   daily_status_updates:
-    agent_reports: "Agents post daily progress summaries"
-    human_updates: "Humans post blockers, achievements, next-day plans"
+    agent_reports: "Planned roles would post daily progress summaries. Nothing posts today."
+    human_updates: "People would post blockers, achievements, and next-day plans"
     format: "Brief, structured updates in #daily-standup"
     
   feedback_delivery:
@@ -2798,7 +2796,7 @@ communication_monitoring:
     protocol_updates: "Communication protocols updated based on team needs"
     
   sentiment_monitoring:
-    team_mood: "F12-OBSERVER tracks team sentiment through communication"
+    team_mood: "F12-OBSERVER would watch team mood in communication. Nothing tracks it now."
     stress_indicators: "Early warning for team burnout or frustration"
     celebration_tracking: "Ensuring team celebrates wins and milestones"
 ```
